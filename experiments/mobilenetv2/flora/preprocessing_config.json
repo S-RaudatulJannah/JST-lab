@@ -1,0 +1,60 @@
+{
+    "arsitektur": "MobileNetV2",
+    "audio": {
+        "format": "wav",
+        "sample_rate": 16000,
+        "mono": true,
+        "durasi": "seluruh audio (tanpa dipotong atau di-padding)",
+        "trim_silence": false
+    },
+    "ekstraksi_fitur": {
+        "jenis": "Mel-spectrogram (librosa)",
+        "n_fft": 1024,
+        "hop_length": 256,
+        "n_mels": 128,
+        "power": 2.0,
+        "window": "hann (default)",
+        "center": true,
+        "fmin": 0,
+        "fmax": 8000,
+        "power_to_db_ref": "np.max",
+        "top_db": 80
+    },
+    "normalisasi_spectrogram": "(mel_db - min) / (max - min + 1e-8), rentang 0-1",
+    "konversi_gambar": {
+        "colormap": "magma (matplotlib), RGB",
+        "tipe": "uint8 = colormap * 255",
+        "flip_vertikal": false,
+        "resize": [
+            224,
+            224
+        ],
+        "metode_resize": "PIL LANCZOS"
+    },
+    "input_model": {
+        "shape": [
+            224,
+            224,
+            3
+        ],
+        "color_mode": "RGB",
+        "rentang_piksel": [
+            0,
+            255
+        ],
+        "normalisasi": "preprocess_input (x/127.5 - 1) sudah ada di dalam model, jangan diulang"
+    },
+    "scaler": null,
+    "class_names": [
+        "alamanda",
+        "anggrek",
+        "dahlia",
+        "krisan",
+        "lily",
+        "matahari",
+        "mawar",
+        "melati",
+        "teratai",
+        "tulip"
+    ]
+}

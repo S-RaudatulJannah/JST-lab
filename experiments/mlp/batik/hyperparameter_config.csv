@@ -1,0 +1,13 @@
+index,experiment,hidden_layers,activation,optimizer,learning_rate,batch_size,dropout_rate,l2_strength
+0,activation_tanh,"(64, 32)",tanh,adam,0.001,32,0.0,0.0
+1,activation_sigmoid,"(64, 32)",sigmoid,adam,0.001,32,0.0,0.0
+2,optimizer_sgd,"(64, 32)",relu,sgd,0.001,32,0.0,0.0
+3,optimizer_rmsprop,"(64, 32)",relu,rmsprop,0.001,32,0.0,0.0
+4,hidden_32_16,"(32, 16)",relu,adam,0.001,32,0.0,0.0
+5,hidden_128_64,"(128, 64)",relu,adam,0.001,32,0.0,0.0
+6,lr_0_0003,"(64, 32)",relu,adam,0.0003,32,0.0,0.0
+7,lr_0_003,"(64, 32)",relu,adam,0.003,32,0.0,0.0
+8,batch_64,"(64, 32)",relu,adam,0.001,64,0.0,0.0
+9,l2_regularization,"(64, 32)",relu,adam,0.001,32,0.0,0.0001
+10,dropout_0_2,"(64, 32)",relu,adam,0.001,32,0.2,0.0
+11,dropout_0_5,"(64, 32)",relu,adam,0.001,32,0.5,0.0

@@ -1,0 +1,2 @@
+index,dataset,architecture,feature_extraction,image_size,input_dim,hidden_layers,activation,optimizer,learning_rate,dropout,...,accuracy,precision_macro,recall_macro,f1_macro,test_loss,parameters,training_time,preprocessing_time,inference_time,average_inference_time
+0,Cats and Dogs,MLP,HOG,64x64,1764,64-32,relu,adam,0.001,0.5,...,0.594203,0.602843,0.594203,0.585497,0.679377,115106,6.718674,4.357724,0.022004,0.000159

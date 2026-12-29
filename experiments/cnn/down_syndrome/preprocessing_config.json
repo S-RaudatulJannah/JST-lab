@@ -1,0 +1,17 @@
+{
+    "dataset": "Down Syndrome Face Images",
+    "architecture": "CNN",
+    "input_size": [
+        160,
+        160
+    ],
+    "color_mode": "RGB",
+    "normalization": "Rescaling 1/255",
+    "augmentation": [
+        "RandomFlip",
+        "RandomRotation",
+        "RandomZoom"
+    ],
+    "feature_extraction": "Raw image pixels",
+    "scaler": null
+}

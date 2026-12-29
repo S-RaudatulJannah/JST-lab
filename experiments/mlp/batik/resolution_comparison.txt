@@ -1,0 +1,21 @@
+resolution_64_baseline | Accuracy: 0.0846 | F1: 0.0401 | Classes: 7/20 | Time: 11.06 s
+resolution_64_sigmoid | Accuracy: 0.0538 | F1: 0.0051 | Classes: 1/20 | Time: 11.16 s
+
+
+                experiment image_size  input_dim  train_accuracy  \
+0       activation_sigmoid      32x32       3072        0.213779   
+10  resolution_64_baseline      64x64      12288        0.089666   
+11                Baseline      32x32       3072        0.087133   
+14   resolution_64_sigmoid      64x64      12288        0.056231   
+
+    val_accuracy  val_macro_f1    val_ce  predicted_classes  parameters  \
+0       0.123077      0.098038  2.892839                 14      199412   
+10      0.084615      0.040093  2.971819                  7      789236   
+11      0.076923      0.029899  2.945222                  7      199412   
+14      0.053846      0.005109  2.997004                  1      789236   
+
+    training_time  
+0       12.058066  
+10      11.055419  
+11      10.323473  
+14      11.161193  

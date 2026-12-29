@@ -1,0 +1,24 @@
+Motif Batik Indonesia (Resti)
+accuracy: 0.26 (51/194)
+batik-bali precision=0.12 recall=0.30 f1-score=0.17 support=10
+batik-betawi precision=0.40 recall=0.40 f1-score=0.40 support=10
+batik-celup precision=1.00 recall=0.40 f1-score=0.57 support=10
+batik-cendrawasih precision=0.33 recall=0.20 f1-score=0.25 support=10
+batik-ceplok precision=0.10 recall=0.33 f1-score=0.15 support=9
+batik-ciamis precision=0.11 recall=0.10 f1-score=0.11 support=10
+batik-garutan precision=0.17 recall=0.10 f1-score=0.12 support=10
+batik-gentongan precision=0.14 recall=0.20 f1-score=0.17 support=10
+batik-kawung precision=0.62 recall=0.56 f1-score=0.59 support=9
+batik-keraton precision=0.19 recall=0.30 f1-score=0.23 support=10
+batik-lasem precision=0.33 recall=0.30 f1-score=0.32 support=10
+batik-megamendung precision=1.00 recall=1.00 f1-score=1.00 support=8
+batik-parang precision=0.56 recall=0.50 f1-score=0.53 support=10
+batik-pekalongan precision=0.00 recall=0.00 f1-score=0.00 support=10
+batik-priangan precision=0.25 recall=0.10 f1-score=0.14 support=10
+batik-sekar precision=0.00 recall=0.00 f1-score=0.00 support=9
+batik-sidoluhur precision=0.25 recall=0.20 f1-score=0.22 support=10
+batik-sidomukti precision=0.00 recall=0.00 f1-score=0.00 support=9
+batik-sogan precision=0.00 recall=0.00 f1-score=0.00 support=10
+batik-tambal precision=0.50 recall=0.40 f1-score=0.44 support=10
+macro avg precision=0.30 recall=0.27 f1-score=0.27 support=194
+weighted avg precision=0.30 recall=0.26 f1-score=0.26 support=194

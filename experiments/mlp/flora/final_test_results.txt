@@ -1,0 +1,9 @@
+=== FINAL TEST RESULTS ===
+Accuracy  : 0.9000
+Precision : 0.9267
+Recall    : 0.9000
+F1-score  : 0.9017
+Test loss : 0.339141
+
+Correct predictions: 27
+Incorrect predictions: 3

@@ -1,0 +1,19 @@
+hog_baseline | Val Accuracy: 0.7492 | F1: 0.7486 | Time: 16.63 s
+hog_batch_64 | Val Accuracy: 0.7692 | F1: 0.7684 | Time: 8.48 s
+
+
+               experiment feature_type image_size  input_dim  train_accuracy  \
+0            hog_batch_64          HOG      64x64       1764        0.815689   
+1            hog_baseline          HOG      64x64       1764        0.847640   
+2                batch_64  RGB Flatten      32x32       3072        0.834764   
+5                Baseline  RGB Flatten      32x32       3072        0.819981   
+6  resolution_64_baseline  RGB Flatten      64x64      12288        0.840248   
+9  resolution_64_batch_64  RGB Flatten      64x64      12288        0.810920   
+
+   val_accuracy  val_macro_f1    val_ce  parameters  training_time  
+0      0.769231      0.768391  0.463169      115106       8.479701  
+1      0.749164      0.748613  0.470907      115106      16.626966  
+2      0.729097      0.727879  0.529946      198818      23.086040  
+5      0.715719      0.714441  0.521324      198818      21.561335  
+6      0.715719      0.713553  0.551346      788642      72.752412  
+9      0.712375      0.710949  0.543979      788642      33.267245  

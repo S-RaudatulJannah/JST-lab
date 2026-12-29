@@ -1,0 +1,4 @@
+split  test  train
+label             
+cats     69    278
+dogs     69    277

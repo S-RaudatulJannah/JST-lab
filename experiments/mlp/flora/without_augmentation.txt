@@ -1,0 +1,6 @@
+Training accuracy: 1.0
+Validation accuracy: 0.9333333373069763
+Validation cross-entropy: 0.3251808285713196
+Validation Macro F1: 0.9314285714285715
+Training time: 8.677855011999782
+Best epoch: 22

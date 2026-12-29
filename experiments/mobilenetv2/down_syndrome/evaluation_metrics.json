@@ -1,0 +1,14 @@
+{
+    "best_epoch": 24,
+    "training_accuracy": 94.43,
+    "validation_accuracy": 88.33,
+    "test_accuracy": 87.0,
+    "test_loss": 0.3308,
+    "total_training": 1400,
+    "total_validation": 300,
+    "total_testing": 300,
+    "class_names": [
+        "downSyndrome",
+        "healthy"
+    ]
+}

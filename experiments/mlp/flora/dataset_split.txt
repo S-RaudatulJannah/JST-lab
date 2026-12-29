@@ -1,0 +1,12 @@
+          Training  Validation  Testing
+label                                  
+alamanda        14           3        3
+anggrek         14           3        3
+dahlia          14           3        3
+krisan          14           3        3
+lily            14           3        3
+matahari        14           3        3
+mawar           14           3        3
+melati          14           3        3
+teratai         14           3        3
+tulip           14           3        3

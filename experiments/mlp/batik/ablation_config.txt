@@ -1,0 +1,15 @@
+=== ABLATION STUDY CONFIGURATION ===
+Best experiment   : lbp_dropout_0_2
+Feature type      : LBP
+Training with aug : (1974, 54)
+Training no aug   : (658, 54)
+Validation        : (130, 54)
+
+=== MODEL CONFIGURATION ===
+hidden_layers     : (64, 32)
+activation        : relu
+optimizer         : adam
+learning_rate     : 0.001
+batch_size        : 32
+dropout_rate      : 0.2
+l2_strength       : 0.0

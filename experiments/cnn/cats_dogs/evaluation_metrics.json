@@ -1,0 +1,26 @@
+{
+    "dataset": "Cats and Dogs",
+    "architecture": "CNN",
+    "number_of_classes": 2,
+    "class_names": [
+        "cats",
+        "dogs"
+    ],
+    "total_train_images": 555,
+    "training_images": 471,
+    "validation_images": 84,
+    "test_images": 138,
+    "test_loss": 0.697367787361145,
+    "test_accuracy": 0.5652173757553101,
+    "test_accuracy_percent": 56.521737575531006,
+    "epochs_completed": 22,
+    "total_parameters": 110018,
+    "image_size": [
+        160,
+        160
+    ],
+    "batch_size": 16,
+    "learning_rate": 0.0003,
+    "optimizer": "Adam",
+    "loss_function": "Sparse Categorical Crossentropy"
+}

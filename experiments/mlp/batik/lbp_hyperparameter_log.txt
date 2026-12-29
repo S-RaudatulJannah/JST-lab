@@ -1,0 +1,15 @@
+[1/12] lbp_activation_tanh | Accuracy: 0.2538 | F1: 0.2299 | Classes: 20/20 | Time: 15.54 s
+[2/12] lbp_activation_sigmoid | Accuracy: 0.2615 | F1: 0.2397 | Classes: 20/20 | Time: 20.73 s
+[3/12] lbp_optimizer_sgd | Accuracy: 0.1615 | F1: 0.1149 | Classes: 18/20 | Time: 21.12 s
+[4/12] lbp_optimizer_rmsprop | Accuracy: 0.2308 | F1: 0.2056 | Classes: 18/20 | Time: 6.37 s
+[5/12] lbp_hidden_32_16 | Accuracy: 0.1615 | F1: 0.1497 | Classes: 20/20 | Time: 7.15 s
+[6/12] lbp_hidden_128_64 | Accuracy: 0.1769 | F1: 0.1689 | Classes: 19/20 | Time: 6.03 s
+[7/12] lbp_lr_0_0003 | Accuracy: 0.1769 | F1: 0.1496 | Classes: 20/20 | Time: 8.15 s
+[8/12] lbp_lr_0_003 | Accuracy: 0.1769 | F1: 0.1728 | Classes: 20/20 | Time: 5.43 s
+[9/12] lbp_batch_64 | Accuracy: 0.2154 | F1: 0.1934 | Classes: 19/20 | Time: 3.79 s
+[10/12] lbp_l2_regularization | Accuracy: 0.2231 | F1: 0.2033 | Classes: 19/20 | Time: 5.91 s
+[11/12] lbp_dropout_0_2 | Accuracy: 0.2615 | F1: 0.2425 | Classes: 20/20 | Time: 6.58 s
+[12/12] lbp_dropout_0_5 | Accuracy: 0.2462 | F1: 0.2180 | Classes: 18/20 | Time: 15.74 s
+
+Seluruh eksperimen selesai.
+Total waktu: 133.46 detik

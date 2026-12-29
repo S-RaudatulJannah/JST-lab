@@ -1,0 +1,76 @@
+{
+  "class_indices": {
+    "downSyndrome": 0,
+    "healthy": 1
+  },
+  "dataset_split": {
+    "train": 1280,
+    "val": 320,
+    "test": 400
+  },
+  "parameters": {
+    "total": 14780610,
+    "total_size_mb": 56.38,
+    "trainable": 7145346,
+    "trainable_size_mb": 27.26,
+    "non_trainable": 7635264,
+    "non_trainable_size_mb": 29.13
+  },
+  "epoch_stopped": "16/30",
+  "best_epoch": 11,
+  "learning_rate_reduction": "1e-4 -> 3e-5 mulai Ep 8 -> 9e-6 mulai Ep 15",
+  "train_at_best_epoch": {
+    "accuracy": 0.9523,
+    "loss": 0.1244
+  },
+  "epoch_16_final": {
+    "accuracy": 0.9734,
+    "loss": 0.0704
+  },
+  "training_time_sec": 2931.4,
+  "test_eval_time_sec": 41.28,
+  "val_accuracy": 0.8969,
+  "val_loss": 0.2676,
+  "test_accuracy": 0.8975,
+  "test_loss": 0.2708,
+  "classification_report": {
+    "n": 400,
+    "downSyndrome": {
+      "precision": 0.9,
+      "recall": 0.89,
+      "f1": 0.9,
+      "support": 200
+    },
+    "healthy": {
+      "precision": 0.89,
+      "recall": 0.91,
+      "f1": 0.9,
+      "support": 200
+    },
+    "accuracy": {
+      "value": 0.9,
+      "correct": 359,
+      "total": 400
+    },
+    "macro_avg": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9
+    },
+    "weighted_avg": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9
+    }
+  },
+  "confusion_matrix_estimate": [
+    [
+      178,
+      22
+    ],
+    [
+      19,
+      181
+    ]
+  ]
+}

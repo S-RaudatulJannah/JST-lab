@@ -1,0 +1,4 @@
+split  train  validation  test
+label                         
+cats     222          56    69
+dogs     222          55    69

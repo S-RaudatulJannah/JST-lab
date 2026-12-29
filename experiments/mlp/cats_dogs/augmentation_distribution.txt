@@ -1,0 +1,3 @@
+      Before Augmentation  After Augmentation
+cats                  222                 666
+dogs                  222                 666

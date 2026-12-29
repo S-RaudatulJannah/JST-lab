@@ -1,0 +1,126 @@
+{
+  "class_indices": {
+    "alamanda": 0,
+    "anggrek": 1,
+    "dahlia": 2,
+    "krisan": 3,
+    "lily": 4,
+    "matahari": 5,
+    "mawar": 6,
+    "melati": 7,
+    "teratai": 8,
+    "tulip": 9
+  },
+  "dataset_split": {
+    "train": 130,
+    "val": 30,
+    "test": 40
+  },
+  "parameters": {
+    "total": 14781642,
+    "total_size_mb": 56.39,
+    "trainable": 7146378,
+    "trainable_size_mb": 27.26,
+    "non_trainable": 7635264,
+    "non_trainable_size_mb": 29.13
+  },
+  "epochs": "30/30",
+  "best_epoch": 26,
+  "best_epoch_val_loss": 0.1655,
+  "final_epoch": 30,
+  "learning_rate_reduction": "ReduceLROnPlateau -> 3e-5 mulai Ep 25 -> 9e-6 pada Ep 30",
+  "train_at_epoch_30": {
+    "accuracy": 0.9308,
+    "loss": 0.2195
+  },
+  "epoch_26_best_val_loss": {
+    "accuracy": 0.9692,
+    "loss": 0.216
+  },
+  "training_time_sec": 1032.19,
+  "training_time_note": "lonjakan CPU di Ep 12 = 70s dan Ep 24 = 307s",
+  "test_eval_time_sec": 4.53,
+  "val_accuracy": 0.9667,
+  "val_loss": 0.1806,
+  "test_accuracy": 0.875,
+  "test_loss": 0.3824,
+  "classification_report": {
+    "n": 40,
+    "accuracy": {
+      "value": 0.88,
+      "correct": 35,
+      "total": 40
+    },
+    "macro_avg": {
+      "precision": 0.91,
+      "recall": 0.88,
+      "f1": 0.88
+    },
+    "weighted_avg": {
+      "precision": 0.91,
+      "recall": 0.88,
+      "f1": 0.88
+    },
+    "confusion_note": "5 salah prediksi (masing-masing 1 dari alamanda, lily, mawar, teratai, tulip) terprediksi sebagai dahlia (3), krisan (1), dan mawar (1).",
+    "alamanda": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.86,
+      "support": 4
+    },
+    "anggrek": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    },
+    "dahlia": {
+      "precision": 0.57,
+      "recall": 1.0,
+      "f1": 0.73,
+      "support": 4
+    },
+    "krisan": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.89,
+      "support": 4
+    },
+    "lily": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.86,
+      "support": 4
+    },
+    "matahari": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    },
+    "mawar": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "support": 4
+    },
+    "melati": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    },
+    "teratai": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.86,
+      "support": 4
+    },
+    "tulip": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.86,
+      "support": 4
+    }
+  }
+}

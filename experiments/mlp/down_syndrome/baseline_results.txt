@@ -1,0 +1,14 @@
+=== BASELINE MLP RESULTS ===
+Training accuracy   : 0.8200
+Validation accuracy : 0.7157
+Validation Macro F1 : 0.7144
+Validation CE       : 0.5213
+Best epoch          : 10
+Total epochs        : 20
+
+
+  experiment  train_accuracy  val_accuracy  val_macro_f1    val_ce  \
+0   Baseline        0.819981      0.715719      0.714441  0.521324   
+
+   parameters  best_epoch  total_epochs  training_time  
+0      198818          10            20      21.561335  

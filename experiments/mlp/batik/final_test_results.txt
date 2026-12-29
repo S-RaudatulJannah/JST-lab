@@ -1,0 +1,13 @@
+=== FINAL MLP BATIK TEST RESULTS ===
+Test accuracy       : 0.1955
+Macro precision     : 0.1727
+Macro recall        : 0.1970
+Macro F1-score      : 0.1760
+Test cross-entropy  : 2.6552
+Correct predictions : 26/133
+Wrong predictions   : 107/133
+Predicted classes   : 20/20
+Total parameters    : 6260
+Preprocessing time  : 9.1105 s
+Batch inference time: 0.012773 s
+Average inference   : 0.0960 ms/image

@@ -1,0 +1,2 @@
+index,dataset,architecture,feature_extraction,image_size,input_dim,hidden_layers,activation,optimizer,learning_rate,dropout,...,accuracy,precision_macro,recall_macro,f1_macro,test_loss,parameters,training_time,preprocessing_time,inference_time,average_inference_time
+0,Down Syndrome,MLP,HOG,64x64,1764,64-32,relu,adam,0.0003,0.0,...,0.79402,0.799348,0.793797,0.793012,0.443212,115106,12.19843,6.299983,0.019235,6.4e-05

@@ -1,0 +1,4 @@
+split         train  validation  test
+label                                
+downSyndrome    698         149   151
+healthy         700         150   150

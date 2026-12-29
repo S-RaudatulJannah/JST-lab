@@ -1,0 +1,11 @@
+           augmentation  training_samples  train_accuracy  val_accuracy  \
+0     With Augmentation              1332        0.835586      0.693694   
+1  Without Augmentation               444        0.831081      0.702703   
+
+   val_macro_f1    val_ce  parameters  training_time  
+0      0.693470  0.609620      115106       8.349427  
+1      0.697897  0.616843      115106       6.718674  
+
+
+Accuracy difference: -0.90 percentage points
+Macro F1 difference: -0.44 percentage points

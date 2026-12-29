@@ -1,0 +1,10 @@
+=== BASELINE RESULTS ===
+Train accuracy: 1.0
+Validation accuracy: 0.9666666388511658
+Train loss: 2.5702367565827444e-05
+Validation loss: 0.049968164414167404
+Validation Macro F1: 0.9657142857142856
+Best epoch: 92
+Total epoch: 100
+Training time: 30.002458472001308
+Model parameters: 237098

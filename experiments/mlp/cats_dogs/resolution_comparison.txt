@@ -1,0 +1,15 @@
+resolution_64_baseline | Val Accuracy: 0.5225 | F1: 0.5211 | Time: 13.15 s
+resolution_64_lr_0_003 | Val Accuracy: 0.5315 | F1: 0.5315 | Time: 14.28 s
+
+
+               experiment image_size  input_dim  train_accuracy  val_accuracy  \
+0                lr_0_003      32x32       3072        0.719970      0.585586   
+2  resolution_64_lr_0_003      64x64      12288        0.755255      0.531532   
+4  resolution_64_baseline      64x64      12288        0.699700      0.522523   
+8                Baseline      32x32       3072        0.707958      0.495495   
+
+   val_macro_f1    val_ce  parameters  training_time  
+0      0.585552  0.694430      198818      11.547780  
+2      0.531494  0.754071      788642      14.283270  
+4      0.521123  0.726850      788642      13.145718  
+8      0.495455  0.702302      198818      11.495500  

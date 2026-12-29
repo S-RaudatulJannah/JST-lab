@@ -1,0 +1,43 @@
+{
+    "arsitektur": "MobileNetV2",
+    "input_model": {
+        "shape": [
+            224,
+            224,
+            3
+        ],
+        "color_mode": "RGB",
+        "rentang_piksel": [
+            0,
+            255
+        ]
+    },
+    "pembersihan_gambar": "putar sesuai EXIF, konversi RGB, simpan ulang JPEG quality 95",
+    "resize": "tf.image.resize bilinear, antialias=False, tanpa menjaga aspect ratio",
+    "normalisasi": "preprocess_input (x/127.5 - 1) sudah ada di dalam model, jangan diulang",
+    "ekstraksi_fitur": "MobileNetV2 pretrained ImageNet, GlobalAveragePooling2D",
+    "scaler": null,
+    "output": "softmax 20 kelas, urutan sesuai class_names",
+    "class_names": [
+        "batik-bali",
+        "batik-betawi",
+        "batik-celup",
+        "batik-cendrawasih",
+        "batik-ceplok",
+        "batik-ciamis",
+        "batik-garutan",
+        "batik-gentongan",
+        "batik-kawung",
+        "batik-keraton",
+        "batik-lasem",
+        "batik-megamendung",
+        "batik-parang",
+        "batik-pekalongan",
+        "batik-priangan",
+        "batik-sekar",
+        "batik-sidoluhur",
+        "batik-sidomukti",
+        "batik-sogan",
+        "batik-tambal"
+    ]
+}

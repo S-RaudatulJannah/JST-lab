@@ -1,0 +1,22 @@
+                   total_images  percentage
+label                                      
+batik-bali                   50    5.096840
+batik-betawi                 50    5.096840
+batik-celup                  50    5.096840
+batik-cendrawasih            49    4.994903
+batik-ceplok                 48    4.892966
+batik-ciamis                 50    5.096840
+batik-garutan                50    5.096840
+batik-gentongan              50    5.096840
+batik-kawung                 45    4.587156
+batik-keraton                50    5.096840
+batik-lasem                  50    5.096840
+batik-megamendung            46    4.689093
+batik-parang                 50    5.096840
+batik-pekalongan             50    5.096840
+batik-priangan               50    5.096840
+batik-sekar                  47    4.791030
+batik-sidoluhur              50    5.096840
+batik-sidomukti              46    4.689093
+batik-sogan                  50    5.096840
+batik-tambal                 50    5.096840

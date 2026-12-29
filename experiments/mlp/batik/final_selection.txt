@@ -1,0 +1,13 @@
+=== FINAL SELECTED MODEL ===
+Experiment          : lbp_dropout_0_2
+Feature type        : LBP
+Augmentation        : True
+Training samples    : 1974
+Input dimension     : 54
+Validation accuracy : 0.2615
+Validation Macro F1 : 0.2425
+Validation CE       : 2.6985
+Parameters          : 6260
+
+Model path          : /content/batik_mlp_experiments/lbp_dropout_0_2.keras
+Scaler path         : /content/batik_mlp_experiments/lbp_scaler.pkl

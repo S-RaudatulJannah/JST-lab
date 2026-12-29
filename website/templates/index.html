@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JST Lab — Klasifikasi Jaringan Saraf Tiruan</title>
+<link rel="stylesheet" href="/static/css/app.css?v=2">
+<link rel="stylesheet" href="/api/experiment-reports/ui.css?v=2">
+<script defer src="/static/js/audio_recorder.js?v=2"></script>
+<script defer src="/static/js/app.js?v=2"></script>
+<script defer src="/api/experiment-reports/ui.js?v=2"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark">J</span><div><strong>JST <span>Lab</span></strong><small>Neural network classification</small></div></div>
+  <nav aria-label="Navigasi utama">
+    <button class="nav-button active" data-page="dashboard" aria-current="page"><span class="nav-mark" aria-hidden="true">▦</span>Dashboard</button>
+    <button class="nav-button" data-page="prediction"><span class="nav-mark" aria-hidden="true">◎</span>Klasifikasi</button>
+    <button class="nav-button" data-page="comparison"><span class="nav-mark" aria-hidden="true">⇄</span>Perbandingan Model</button>
+    <button class="nav-button" data-page="experiments"><span class="nav-mark" aria-hidden="true">▥</span>Hasil Eksperimen</button>
+  </nav>
+  <div class="sidebar-footer"><div class="local-dot"></div><div>Proyek Jaringan Saraf Tiruan<small>Lingkungan lokal</small></div></div>
+</aside>
+<main>
+  <header class="page-header">
+    <div><h1 id="page-title">Dashboard</h1><p class="muted" id="page-subtitle">Ringkasan model dan dataset klasifikasi.</p></div>
+    <span class="status-badge" id="server-status" role="status">Memeriksa backend…</span>
+  </header>
+
+  <section id="dashboard" class="section active" aria-label="Dashboard">
+    <div class="stats">
+      <article class="stat"><span class="muted">Model terintegrasi</span><strong id="total-models">—</strong><small>Model hasil training</small></article>
+      <article class="stat"><span class="muted">Arsitektur</span><strong id="total-architectures">—</strong><small>MLP · MobileNetV2 · VGG16 · CNN</small></article>
+      <article class="stat"><span class="muted">Dataset</span><strong id="total-datasets">—</strong><small>1 audio · 3 gambar</small></article>
+    </div>
+    <div class="section-heading"><h2>Pilih dataset</h2></div>
+    <div class="dataset-grid">
+      <button class="dataset-card" data-dataset="flora"><span class="dataset-type">AUDIO · 10 KELAS</span><strong>Flora Vokal</strong><span>Ucapkan nama bunga atau unggah WAV.</span><span class="dataset-action">Mulai klasifikasi →</span></button>
+      <button class="dataset-card" data-dataset="cats_dogs"><span class="dataset-type">GAMBAR · 2 KELAS</span><strong>Cats and Dogs</strong><span>Klasifikasi foto kucing atau anjing.</span><span class="dataset-action">Mulai klasifikasi →</span></button>
+      <button class="dataset-card" data-dataset="batik"><span class="dataset-type">GAMBAR · 20 KELAS</span><strong>Motif Batik</strong><span>Kenali kelas motif batik.</span><span class="dataset-action">Mulai klasifikasi →</span></button>
+      <button class="dataset-card" data-dataset="down_syndrome"><span class="dataset-type">DATASET AKADEMIK · 2 KELAS</span><strong>Down Syndrome</strong><span>Evaluasi sampel akademik, bukan diagnosis.</span><span class="dataset-action">Buka evaluasi →</span></button>
+    </div>
+    <div class="dashboard-grid">
+      <article class="panel">
+        <div class="panel-heading"><div><h2>Performa test set</h2><p class="muted">Accuracy yang dilaporkan pada eksperimen asli.</p></div><select id="dashboard-metric-dataset" aria-label="Dataset grafik dashboard"><option value="flora">Flora Vokal</option><option value="cats_dogs">Cats and Dogs</option><option value="batik">Motif Batik</option><option value="down_syndrome">Down Syndrome</option></select></div>
+        <div id="dashboard-chart" class="dashboard-chart"><p class="muted">Memuat hasil eksperimen…</p></div>
+        <p class="muted small">Test set antararsitektur tidak selalu identik.</p>
+        <button class="text-button" data-go="experiments">Buka hasil eksperimen →</button>
+      </article>
+      <article class="panel quick-panel">
+        <h2>Bandingkan arsitektur</h2>
+        <p class="muted">Jalankan empat model pada input yang sama dan lihat kelas prediksi, skor, serta waktu proses.</p>
+        <div class="architecture-list"><span>MLP</span><span>MobileNetV2</span><span>VGG16</span><span>CNN</span></div>
+        <button class="primary-button" data-go="comparison">Bandingkan model</button>
+      </article>
+    </div>
+    <article class="panel">
+      <div class="panel-heading"><div><h2>Model tersedia</h2><p class="muted" id="model-count">Memuat model…</p></div><select id="model-filter" aria-label="Filter dataset model"><option value="all">Semua dataset</option><option value="flora">Flora Vokal</option><option value="cats_dogs">Cats and Dogs</option><option value="batik">Motif Batik</option><option value="down_syndrome">Down Syndrome</option></select></div>
+      <div class="table-wrap"><table><thead><tr><th>Arsitektur</th><th>Dataset</th><th>Dimensi input</th><th>Kelas</th><th>Ukuran</th></tr></thead><tbody id="models-table"></tbody></table></div>
+    </article>
+  </section>
+
+  <section id="predict-section" class="section" aria-label="Pengujian model">
+    <form id="prediction-form">
+      <div class="input-layout">
+        <article class="panel settings-panel">
+          <h2>Pengaturan</h2>
+          <div class="field"><label for="dataset">Dataset</label><select id="dataset" name="dataset"><option value="cats_dogs">Cats and Dogs</option><option value="flora">Flora Vokal</option><option value="batik">Motif Batik</option><option value="down_syndrome">Down Syndrome</option></select></div>
+          <div class="field" id="architecture-field"><label for="architecture">Arsitektur</label><select id="architecture" name="architecture"><option value="mlp">MLP</option><option value="mobilenetv2">MobileNetV2</option><option value="vgg16">VGG16</option><option value="cnn">CNN</option></select></div>
+          <div id="all-architectures" hidden><label>Arsitektur</label><div class="architecture-list"><span>MLP</span><span>MobileNetV2</span><span>VGG16</span><span>CNN</span></div></div>
+          <div class="dataset-info"><strong id="dataset-info-name">Cats and Dogs</strong><p id="dataset-info-desc" class="muted">Gambar · 2 kelas</p><p id="class-guide" class="small"></p></div>
+          <div id="academic-notice" class="notice" hidden>
+            <strong>Penggunaan akademik saja</strong><p>Gunakan hanya sampel dataset yang diizinkan. Bukan alat diagnosis atau skrining medis.</p>
+            <label class="check-label"><input type="checkbox" id="academic-confirmed">Saya menggunakan sampel dataset akademik yang diizinkan.</label>
+          </div>
+        </article>
+        <article class="panel input-panel">
+          <div class="panel-heading"><h2 id="input-title">Input gambar</h2><span id="input-format" class="format-tag">JPG / PNG / BMP</span></div>
+          <div id="input-mode" class="segments" role="group" aria-label="Metode input audio" hidden>
+            <button type="button" id="mode-record" aria-pressed="true">Rekam suara</button><button type="button" id="mode-upload" aria-pressed="false">Upload audio</button>
+          </div>
+          <div id="record-panel" hidden>
+            <div class="recorder">
+              <div class="mic-symbol" aria-hidden="true"><span class="mic-head"></span><span class="mic-stand"></span></div>
+              <div id="record-state" class="record-state" role="status" aria-live="polite">Siap merekam</div>
+              <div class="timer" id="record-timer">00:00</div>
+              <canvas id="waveform" width="720" height="90" aria-label="Visualisasi sinyal mikrofon"></canvas>
+              <p class="muted" id="record-guide">Segera ucapkan satu nama bunga (sekitar 1–2 detik), lalu berhenti. Maksimal 6 detik.</p>
+              <div class="record-actions"><button type="button" class="primary-button" id="record-start">Mulai rekam</button><button type="button" class="danger-button" id="record-stop" disabled>Berhenti</button><button type="button" class="secondary-button" id="record-reset" hidden>Rekam ulang</button></div>
+            </div>
+            <p id="record-error" class="inline-error" role="alert" hidden></p>
+          </div>
+          <div id="upload-panel">
+            <div id="drop-zone" class="drop-zone">
+              <span class="upload-symbol" aria-hidden="true">↑</span>
+              <strong id="drop-title">Tarik gambar ke sini</strong><span class="muted" id="file-hint">JPG, JPEG, PNG, BMP · maksimal 20 MB</span>
+              <label class="secondary-button file-label" for="file-input">Pilih file<input type="file" id="file-input" name="file" accept=".jpg,.jpeg,.png,.bmp"></label>
+            </div>
+          </div>
+          <div id="preview" class="preview" hidden>
+            <div class="preview-header"><div><strong id="preview-name"></strong><small id="preview-meta"></small></div><button type="button" class="text-button" id="clear-file">Hapus</button></div>
+            <img id="image-preview" alt="Pratinjau gambar yang dipilih" hidden>
+            <audio id="audio-preview" controls preload="metadata" hidden></audio>
+            <p id="private-preview" class="muted small" hidden>Pratinjau wajah tidak ditampilkan untuk dataset akademik ini.</p>
+          </div>
+          <div id="input-error" class="inline-error" role="alert" hidden></div>
+          <div class="submit-row"><span class="muted small" id="input-ready">Pilih file untuk menguji model.</span><button type="submit" class="primary-button" id="predict-button" disabled>Jalankan prediksi</button></div>
+        </article>
+      </div>
+    </form>
+    <div id="result-message" aria-live="polite"></div>
+    <div id="comparison-summary"></div>
+    <div id="prediction-results" class="results" aria-label="Hasil prediksi"></div>
+  </section>
+  <section id="experiments" class="section" aria-label="Hasil eksperimen">
+    <div id="experiment-mount"></div>
+  </section>
+</main>
+</body>
+</html>

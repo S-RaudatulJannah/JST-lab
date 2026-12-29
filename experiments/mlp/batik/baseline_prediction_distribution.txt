@@ -1,0 +1,26 @@
+                   Actual  Predicted
+batik-bali              6         98
+batik-betawi            6          3
+batik-celup             7          3
+batik-cendrawasih       7          3
+batik-ceplok            6          0
+batik-ciamis            5          0
+batik-garutan           7          0
+batik-gentongan         8          3
+batik-kawung            5          0
+batik-keraton           6          0
+batik-lasem             8          0
+batik-megamendung       7          0
+batik-parang            5          0
+batik-pekalongan        7          0
+batik-priangan          6          0
+batik-sekar             6          0
+batik-sidoluhur         7          0
+batik-sidomukti         8          0
+batik-sogan             7         18
+batik-tambal            6          2
+
+=== PREDICTION COVERAGE ===
+Total available classes: 20
+Classes predicted: 7
+Classes never predicted: 13

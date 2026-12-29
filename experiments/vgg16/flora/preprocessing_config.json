@@ -1,0 +1,49 @@
+{
+  "input_size": [
+    224,
+    224,
+    3
+  ],
+  "normalization": "rescale 1./255",
+  "feature_extraction": "VGG16 pretrained ImageNet (include_top=False), fine-tune layer prefix block5, GlobalAveragePooling2D -> Dense(128, relu) -> Dropout(0.5) -> Dense(num_classes, softmax)",
+  "augmentation_during_training": {
+    "status": "inactive/nonaktif",
+    "parameters": {
+      "geometric_augmentation": "disabled; train_dila.py passes augmentation=False"
+    }
+  },
+  "audio_to_image": {
+    "sr": 22050,
+    "mono": true,
+    "n_mels": 128,
+    "mel_scale": "Mel-Spectrogram",
+    "power_to_db": {
+      "ref": "np.max"
+    },
+    "figsize": [
+      5,
+      3
+    ],
+    "dpi": 100,
+    "format": "PNG",
+    "colormap": "magma",
+    "origin": "lower",
+    "axis": "off",
+    "subplots_adjust": {
+      "left": 0,
+      "right": 1,
+      "bottom": 0,
+      "top": 1
+    },
+    "savefig": {
+      "bbox_inches": "tight",
+      "pad_inches": 0
+    }
+  },
+  "framework": {
+    "tensorflow": "2.15.0",
+    "numpy": "1.24.3",
+    "librosa": "required",
+    "soundfile": "required"
+  }
+}

@@ -1,0 +1,21 @@
+                   Before Augmentation  After Augmentation
+batik-bali                          32                  96
+batik-betawi                        36                 108
+batik-celup                         37                 111
+batik-cendrawasih                   35                 105
+batik-ceplok                        27                  81
+batik-ciamis                        34                 102
+batik-garutan                       33                  99
+batik-gentongan                     35                 105
+batik-kawung                        27                  81
+batik-keraton                       33                  99
+batik-lasem                         36                 108
+batik-megamendung                   32                  96
+batik-parang                        33                  99
+batik-pekalongan                    32                  96
+batik-priangan                      33                  99
+batik-sekar                         31                  93
+batik-sidoluhur                     33                  99
+batik-sidomukti                     28                  84
+batik-sogan                         36                 108
+batik-tambal                        35                 105

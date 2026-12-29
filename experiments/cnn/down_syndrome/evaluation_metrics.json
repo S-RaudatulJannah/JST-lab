@@ -1,0 +1,26 @@
+{
+    "dataset": "Down Syndrome Face Images",
+    "architecture": "CNN",
+    "class_names": [
+        "downSyndrome",
+        "healthy"
+    ],
+    "number_of_classes": 2,
+    "total_images": 2000,
+    "training_images": 1400,
+    "validation_images": 300,
+    "testing_images": 300,
+    "test_loss": 0.5864114165306091,
+    "test_accuracy": 0.6933333277702332,
+    "test_accuracy_percent": 69.33333277702332,
+    "epochs_completed": 30,
+    "total_parameters": 110018,
+    "image_size": [
+        160,
+        160
+    ],
+    "batch_size": 16,
+    "learning_rate": 0.0003,
+    "optimizer": "Adam",
+    "loss_function": "Sparse Categorical Crossentropy"
+}

@@ -1,0 +1,24 @@
+=== FINAL TEST RESULTS ===
+Accuracy  : 0.5942
+Precision : 0.6028
+Recall    : 0.5942
+F1-score  : 0.5855
+Test loss : 0.679377
+
+Correct predictions  : 82
+Incorrect predictions: 56
+
+
+         dataset architecture feature_extraction image_size  input_dim  \
+0  Cats and Dogs          MLP                HOG      64x64       1764   
+
+  hidden_layers activation optimizer  learning_rate  dropout  ...  accuracy  \
+0         64-32       relu      adam          0.001      0.5  ...  0.594203   
+
+   precision_macro  recall_macro  f1_macro  test_loss  parameters  \
+0         0.602843      0.594203  0.585497   0.679377      115106   
+
+   training_time  preprocessing_time  inference_time  average_inference_time  
+0       6.718674            4.357724        0.022004                0.000159  
+
+[1 rows x 24 columns]

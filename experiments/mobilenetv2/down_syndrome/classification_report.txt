@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+downSyndrome     0.9111    0.8200    0.8632       150
+     healthy     0.8364    0.9200    0.8762       150
+
+    accuracy                         0.8700       300
+   macro avg     0.8737    0.8700    0.8697       300
+weighted avg     0.8737    0.8700    0.8697       300

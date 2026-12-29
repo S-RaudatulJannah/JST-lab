@@ -1,0 +1,2 @@
+index,experiment,train_accuracy,val_accuracy,val_macro_f1,val_ce,parameters,best_epoch,total_epochs,training_time
+0,Baseline,0.087133,0.076923,0.029899,2.945222,199412,11,21,10.323473

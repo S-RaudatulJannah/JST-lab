@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.594203,
+  "precision_macro": 0.602843,
+  "recall_macro": 0.594203,
+  "f1_macro": 0.585497,
+  "test_samples": 138,
+  "test_loss": 0.679377,
+  "metric_precision": "6 desimal dari tabel notebook"
+}

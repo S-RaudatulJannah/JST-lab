@@ -1,0 +1,19 @@
+=== AUGMENTATION ABLATION STUDY ===
+
+
+           augmentation  training_samples  train_accuracy  val_accuracy  \
+0     With Augmentation              1974        0.382979      0.261538   
+1  Without Augmentation               658        0.346505      0.230769   
+
+   val_macro_f1    val_ce  predicted_classes  parameters  best_epoch  \
+0      0.242549  2.698459                 20        6260          16   
+1      0.209740  2.745369                 18        6260          27   
+
+   training_time  
+0       6.582798  
+1       9.848851  
+
+
+=== AUGMENTATION EFFECT ===
+Accuracy difference : +3.08 percentage points
+Macro F1 difference : +0.0328

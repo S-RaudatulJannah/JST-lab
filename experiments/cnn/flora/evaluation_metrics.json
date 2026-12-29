@@ -1,0 +1,35 @@
+{
+    "dataset": "Flower Audio Spectrogram",
+    "architecture": "CNN",
+    "class_names": [
+        "alamanda",
+        "anggrek",
+        "dahlia",
+        "krisan",
+        "lily",
+        "matahari",
+        "mawar",
+        "melati",
+        "teratai",
+        "tulip"
+    ],
+    "number_of_classes": 10,
+    "total_audio_files": 200,
+    "training_audio_files": 140,
+    "validation_audio_files": 30,
+    "testing_audio_files": 30,
+    "test_loss": 2.298887014389038,
+    "test_accuracy": 0.10000000149011612,
+    "test_accuracy_percent": 10.000000149011612,
+    "epochs_completed": 30,
+    "total_parameters": 111050,
+    "image_size": [
+        160,
+        160
+    ],
+    "batch_size": 16,
+    "learning_rate": 0.0003,
+    "optimizer": "Adam",
+    "loss_function": "Sparse Categorical Crossentropy",
+    "audio_representation": "Log Spectrogram"
+}

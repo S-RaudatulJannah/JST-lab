@@ -1,0 +1,15 @@
+Bunga Audio Mel-Spectrogram (Dila)
+accuracy: 0.88 (35/40)
+alamanda precision=1.00 recall=0.75 f1-score=0.86 support=4
+anggrek precision=1.00 recall=1.00 f1-score=1.00 support=4
+dahlia precision=0.57 recall=1.00 f1-score=0.73 support=4
+krisan precision=0.80 recall=1.00 f1-score=0.89 support=4
+lily precision=1.00 recall=0.75 f1-score=0.86 support=4
+matahari precision=1.00 recall=1.00 f1-score=1.00 support=4
+mawar precision=0.75 recall=0.75 f1-score=0.75 support=4
+melati precision=1.00 recall=1.00 f1-score=1.00 support=4
+teratai precision=1.00 recall=0.75 f1-score=0.86 support=4
+tulip precision=1.00 recall=0.75 f1-score=0.86 support=4
+macro avg precision=0.91 recall=0.88 f1-score=0.88 support=40
+weighted avg precision=0.91 recall=0.88 f1-score=0.88 support=40
+confusion_note: 5 salah prediksi (masing-masing 1 dari alamanda, lily, mawar, teratai, tulip) terprediksi sebagai dahlia (3), krisan (1), dan mawar (1).

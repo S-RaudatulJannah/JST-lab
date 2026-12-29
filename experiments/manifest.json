@@ -1,0 +1,1695 @@
+{
+  "schema_version": 1,
+  "description": "Hasil evaluasi tersimpan dari notebook dan ZIP kelompok, bukan eksperimen baru.",
+  "notes": [
+    "Accuracy, precision_macro, recall_macro, f1_macro pada skala 0–1.",
+    "Skor evaluasi test set tidak sama dengan confidence satu prediksi.",
+    "Pembagian dan jumlah sampel uji antar model dapat berbeda; jangan menyimpulkan ranking arsitektur yang adil tanpa evaluasi pada test set identik.",
+    "Eksperimen hyperparameter dan ablation yang tersimpan adalah hasil validasi, bukan hasil test final.",
+    "Dataset Down Syndrome hanya untuk evaluasi akademik agregat, bukan diagnosis."
+  ],
+  "models": [
+    {
+      "architecture": "mlp",
+      "dataset": "flora",
+      "source": "klasifikasi_bunga_mlp.ipynb",
+      "metrics": {
+        "accuracy": 0.9,
+        "precision_macro": 0.926667,
+        "recall_macro": 0.9,
+        "f1_macro": 0.901667,
+        "test_samples": 30,
+        "test_loss": 0.339141,
+        "metric_precision": "6 desimal dari tabel notebook"
+      },
+      "notes": [
+        "Learning curves yang disertakan adalah baseline, bukan kurva model final. Tabel diambil dari tampilan output notebook yang tersimpan; jika output terpotong, bagian hilang tidak direkonstruksi."
+      ],
+      "files": [
+        {
+          "path": "mlp/flora/class_distribution.txt",
+          "kind": "experiment_text",
+          "label": "distribusi kelas",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 8 (distribusi kelas)"
+        },
+        {
+          "path": "mlp/flora/class_distribution.csv",
+          "kind": "experiment_table",
+          "label": "distribusi kelas",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 8 (distribusi kelas)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/flora/class_distribution.png",
+          "kind": "experiment_chart",
+          "label": "distribusi kelas",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 8 (distribusi kelas)"
+        },
+        {
+          "path": "mlp/flora/dataset_split.txt",
+          "kind": "experiment_text",
+          "label": "15 — Visualisasi distribusi dataset",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 14 (15 — Visualisasi distribusi dataset)"
+        },
+        {
+          "path": "mlp/flora/dataset_split.csv",
+          "kind": "experiment_table",
+          "label": "15 — Visualisasi distribusi dataset",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 14 (15 — Visualisasi distribusi dataset)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/flora/dataset_split.png",
+          "kind": "experiment_chart",
+          "label": "15 — Visualisasi distribusi dataset",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 14 (15 — Visualisasi distribusi dataset)"
+        },
+        {
+          "path": "mlp/flora/baseline_history_head_tail.txt",
+          "kind": "experiment_text",
+          "label": "58 — Training History",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 58 (58 — Training History)"
+        },
+        {
+          "path": "mlp/flora/baseline_history_head_tail_1.csv",
+          "kind": "experiment_table",
+          "label": "58 — Training History",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 58 (58 — Training History)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/flora/baseline_history_head_tail_2.csv",
+          "kind": "experiment_table",
+          "label": "58 — Training History",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 58 (58 — Training History)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/flora/training_history_baseline.png",
+          "kind": "training_history_baseline",
+          "label": "59 — Learning Curve Visualization",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 59 (59 — Learning Curve Visualization)",
+          "note": "Kurva baseline"
+        },
+        {
+          "path": "mlp/flora/baseline_results.txt",
+          "kind": "experiment_text",
+          "label": "60 — Baseline Evaluation",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 60 (60 — Baseline Evaluation)"
+        },
+        {
+          "path": "mlp/flora/hyperparameter_config.txt",
+          "kind": "experiment_text",
+          "label": "64 — Experiment Configurations",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 64 (64 — Experiment Configurations)"
+        },
+        {
+          "path": "mlp/flora/hyperparameter_comparison.txt",
+          "kind": "experiment_text",
+          "label": "66 — Experiment Comparison",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 66 (66 — Experiment Comparison)"
+        },
+        {
+          "path": "mlp/flora/hyperparameter_comparison.csv",
+          "kind": "experiment_table",
+          "label": "66 — Experiment Comparison",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 66 (66 — Experiment Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/flora/hyperparameter_chart_1.png",
+          "kind": "experiment_chart",
+          "label": "67 — Visualisasi hasil eksperimen",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 67 (67 — Visualisasi hasil eksperimen)"
+        },
+        {
+          "path": "mlp/flora/hyperparameter_chart_2.png",
+          "kind": "experiment_chart",
+          "label": "67 — Visualisasi hasil eksperimen",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 67 (67 — Visualisasi hasil eksperimen)"
+        },
+        {
+          "path": "mlp/flora/without_augmentation.txt",
+          "kind": "experiment_text",
+          "label": "71 — Evaluasi Tanpa Augmentasi",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 71 (71 — Evaluasi Tanpa Augmentasi)"
+        },
+        {
+          "path": "mlp/flora/ablation_comparison.txt",
+          "kind": "experiment_text",
+          "label": "72 — Perbandingan Ablation Study",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 72 (72 — Perbandingan Ablation Study)"
+        },
+        {
+          "path": "mlp/flora/ablation_comparison.csv",
+          "kind": "experiment_table",
+          "label": "72 — Perbandingan Ablation Study",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 72 (72 — Perbandingan Ablation Study)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/flora/final_test_results.txt",
+          "kind": "experiment_text",
+          "label": "77 — Final Test Evaluation",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 77 (77 — Final Test Evaluation)"
+        },
+        {
+          "path": "mlp/flora/classification_report.txt",
+          "kind": "classification_report",
+          "label": "78 — Per-Class Evaluation",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 78 (78 — Per-Class Evaluation)"
+        },
+        {
+          "path": "mlp/flora/classification_report.csv",
+          "kind": "classification_report_table",
+          "label": "78 — Per-Class Evaluation",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 78 (78 — Per-Class Evaluation)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/flora/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "79 — Confusion Matrix Visualization",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 79 (79 — Confusion Matrix Visualization)"
+        },
+        {
+          "path": "mlp/flora/final_evaluation_summary.txt",
+          "kind": "experiment_text",
+          "label": "81 — Final Evaluation Results",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 81 (81 — Final Evaluation Results)"
+        },
+        {
+          "path": "mlp/flora/final_evaluation_summary.csv",
+          "kind": "experiment_table",
+          "label": "81 — Final Evaluation Results",
+          "source": "klasifikasi_bunga_mlp.ipynb :: cell index 81 (81 — Final Evaluation Results)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/flora/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Ringkasan evaluasi dari notebook",
+          "source": "klasifikasi_bunga_mlp.ipynb"
+        }
+      ]
+    },
+    {
+      "architecture": "mlp",
+      "dataset": "cats_dogs",
+      "source": "MLP_Cats_and_Dogs.ipynb",
+      "metrics": {
+        "accuracy": 0.594203,
+        "precision_macro": 0.602843,
+        "recall_macro": 0.594203,
+        "f1_macro": 0.585497,
+        "test_samples": 138,
+        "test_loss": 0.679377,
+        "metric_precision": "6 desimal dari tabel notebook"
+      },
+      "notes": [
+        "Learning curves yang disertakan adalah baseline, bukan kurva model final. Tabel diambil dari tampilan output notebook yang tersimpan; jika output terpotong, bagian hilang tidak direkonstruksi."
+      ],
+      "files": [
+        {
+          "path": "mlp/cats_dogs/class_distribution.txt",
+          "kind": "experiment_text",
+          "label": "6 — Class Distribution",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 5 (6 — Class Distribution)"
+        },
+        {
+          "path": "mlp/cats_dogs/class_distribution.csv",
+          "kind": "experiment_table",
+          "label": "6 — Class Distribution",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 5 (6 — Class Distribution)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/class_distribution.png",
+          "kind": "experiment_chart",
+          "label": "6 — Class Distribution",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 5 (6 — Class Distribution)"
+        },
+        {
+          "path": "mlp/cats_dogs/dataset_split.txt",
+          "kind": "experiment_text",
+          "label": "12 - Dataset Distribution After Splitting",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 11 (12 - Dataset Distribution After Splitting)"
+        },
+        {
+          "path": "mlp/cats_dogs/dataset_split.csv",
+          "kind": "experiment_table",
+          "label": "12 - Dataset Distribution After Splitting",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 11 (12 - Dataset Distribution After Splitting)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/dataset_split.png",
+          "kind": "experiment_chart",
+          "label": "12 - Dataset Distribution After Splitting",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 11 (12 - Dataset Distribution After Splitting)"
+        },
+        {
+          "path": "mlp/cats_dogs/augmentation_distribution.txt",
+          "kind": "experiment_text",
+          "label": "21 - Class Distribution After Augmentation",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 20 (21 - Class Distribution After Augmentation)"
+        },
+        {
+          "path": "mlp/cats_dogs/augmentation_distribution.csv",
+          "kind": "experiment_table",
+          "label": "21 - Class Distribution After Augmentation",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 20 (21 - Class Distribution After Augmentation)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/augmentation_distribution.png",
+          "kind": "experiment_chart",
+          "label": "21 - Class Distribution After Augmentation",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 20 (21 - Class Distribution After Augmentation)"
+        },
+        {
+          "path": "mlp/cats_dogs/baseline_results.txt",
+          "kind": "experiment_text",
+          "label": "26 - Baseline Model Evaluation",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 25 (26 - Baseline Model Evaluation)"
+        },
+        {
+          "path": "mlp/cats_dogs/baseline_results.csv",
+          "kind": "experiment_table",
+          "label": "26 - Baseline Model Evaluation",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 25 (26 - Baseline Model Evaluation)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/training_history_baseline.png",
+          "kind": "training_history_baseline",
+          "label": "27 - Baseline Learning Curve",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 26 (27 - Baseline Learning Curve)",
+          "note": "Kurva baseline"
+        },
+        {
+          "path": "mlp/cats_dogs/baseline_confusion_and_report.txt",
+          "kind": "experiment_text",
+          "label": "28 - Baseline Confusion Matrix and Classification Report",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 27 (28 - Baseline Confusion Matrix and Classification Report)"
+        },
+        {
+          "path": "mlp/cats_dogs/baseline_confusion_and_report.csv",
+          "kind": "experiment_table",
+          "label": "28 - Baseline Confusion Matrix and Classification Report",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 27 (28 - Baseline Confusion Matrix and Classification Report)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/baseline_confusion_and_report.png",
+          "kind": "experiment_chart",
+          "label": "28 - Baseline Confusion Matrix and Classification Report",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 27 (28 - Baseline Confusion Matrix and Classification Report)"
+        },
+        {
+          "path": "mlp/cats_dogs/hyperparameter_config.txt",
+          "kind": "experiment_text",
+          "label": "30 - Hyperparameter Experiment Configuration",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 29 (30 - Hyperparameter Experiment Configuration)"
+        },
+        {
+          "path": "mlp/cats_dogs/hyperparameter_config.csv",
+          "kind": "experiment_table",
+          "label": "30 - Hyperparameter Experiment Configuration",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 29 (30 - Hyperparameter Experiment Configuration)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/hyperparameter_comparison.txt",
+          "kind": "experiment_text",
+          "label": "33 - Hyperparameter Experiment Comparison",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 32 (33 - Hyperparameter Experiment Comparison)"
+        },
+        {
+          "path": "mlp/cats_dogs/hyperparameter_comparison.csv",
+          "kind": "experiment_table",
+          "label": "33 - Hyperparameter Experiment Comparison",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 32 (33 - Hyperparameter Experiment Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/hyperparameter_chart.png",
+          "kind": "experiment_chart",
+          "label": "34 - Hyperparameter Comparison Visualization",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 33 (34 - Hyperparameter Comparison Visualization)"
+        },
+        {
+          "path": "mlp/cats_dogs/resolution_comparison.txt",
+          "kind": "experiment_text",
+          "label": "37 - Image Resolution Experiment",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 36 (37 - Image Resolution Experiment)"
+        },
+        {
+          "path": "mlp/cats_dogs/resolution_comparison.csv",
+          "kind": "experiment_table",
+          "label": "37 - Image Resolution Experiment",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 36 (37 - Image Resolution Experiment)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/hog_comparison.txt",
+          "kind": "experiment_text",
+          "label": "40 - HOG-Based MLP Experiments",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 39 (40 - HOG-Based MLP Experiments)"
+        },
+        {
+          "path": "mlp/cats_dogs/hog_comparison.csv",
+          "kind": "experiment_table",
+          "label": "40 - HOG-Based MLP Experiments",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 39 (40 - HOG-Based MLP Experiments)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/hog_hyperparameter_config.txt",
+          "kind": "experiment_text",
+          "label": "41 - HOG Hyperparameter Experiment Configuration",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 40 (41 - HOG Hyperparameter Experiment Configuration)"
+        },
+        {
+          "path": "mlp/cats_dogs/hog_hyperparameter_config.csv",
+          "kind": "experiment_table",
+          "label": "41 - HOG Hyperparameter Experiment Configuration",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 40 (41 - HOG Hyperparameter Experiment Configuration)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/hog_hyperparameter_comparison.txt",
+          "kind": "experiment_text",
+          "label": "43 - HOG Hyperparameter Experiment Comparison",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 42 (43 - HOG Hyperparameter Experiment Comparison)"
+        },
+        {
+          "path": "mlp/cats_dogs/hog_hyperparameter_comparison.csv",
+          "kind": "experiment_table",
+          "label": "43 - HOG Hyperparameter Experiment Comparison",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 42 (43 - HOG Hyperparameter Experiment Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/hog_hyperparameter_chart.png",
+          "kind": "experiment_chart",
+          "label": "44 - HOG Experiment Visualization",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 43 (44 - HOG Experiment Visualization)"
+        },
+        {
+          "path": "mlp/cats_dogs/ablation_comparison.txt",
+          "kind": "experiment_text",
+          "label": "47 - Augmentation Ablation Comparison",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 46 (47 - Augmentation Ablation Comparison)"
+        },
+        {
+          "path": "mlp/cats_dogs/ablation_comparison.csv",
+          "kind": "experiment_table",
+          "label": "47 - Augmentation Ablation Comparison",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 46 (47 - Augmentation Ablation Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/ablation_chart.png",
+          "kind": "experiment_chart",
+          "label": "48 - Ablation Study Visualization",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 47 (48 - Ablation Study Visualization)"
+        },
+        {
+          "path": "mlp/cats_dogs/final_test_results.txt",
+          "kind": "experiment_text",
+          "label": "52 - Final Test Evaluation",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 51 (52 - Final Test Evaluation)"
+        },
+        {
+          "path": "mlp/cats_dogs/final_test_results.csv",
+          "kind": "experiment_table",
+          "label": "52 - Final Test Evaluation",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 51 (52 - Final Test Evaluation)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/classification_report.txt",
+          "kind": "classification_report",
+          "label": "53 - Final Classification Report and Confusion Matrix",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 52 (53 - Final Classification Report and Confusion Matrix)"
+        },
+        {
+          "path": "mlp/cats_dogs/classification_report.csv",
+          "kind": "classification_report_table",
+          "label": "53 - Final Classification Report and Confusion Matrix",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 52 (53 - Final Classification Report and Confusion Matrix)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/cats_dogs/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "53 - Final Classification Report and Confusion Matrix",
+          "source": "MLP_Cats_and_Dogs.ipynb :: cell index 52 (53 - Final Classification Report and Confusion Matrix)"
+        },
+        {
+          "path": "mlp/cats_dogs/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Ringkasan evaluasi dari notebook",
+          "source": "MLP_Cats_and_Dogs.ipynb"
+        }
+      ]
+    },
+    {
+      "architecture": "mlp",
+      "dataset": "down_syndrome",
+      "source": "MLP_Down_Syndrome.ipynb",
+      "metrics": {
+        "accuracy": 0.79402,
+        "precision_macro": 0.799348,
+        "recall_macro": 0.793797,
+        "f1_macro": 0.793012,
+        "test_samples": 301,
+        "test_loss": 0.443212,
+        "metric_precision": "6 desimal dari tabel notebook"
+      },
+      "notes": [
+        "Learning curves yang disertakan adalah baseline, bukan kurva model final. Tabel diambil dari tampilan output notebook yang tersimpan; jika output terpotong, bagian hilang tidak direkonstruksi."
+      ],
+      "files": [
+        {
+          "path": "mlp/down_syndrome/class_distribution.txt",
+          "kind": "experiment_text",
+          "label": "6 - Class Distribution",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 5 (6 - Class Distribution)"
+        },
+        {
+          "path": "mlp/down_syndrome/class_distribution.csv",
+          "kind": "experiment_table",
+          "label": "6 - Class Distribution",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 5 (6 - Class Distribution)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/class_distribution.png",
+          "kind": "experiment_chart",
+          "label": "6 - Class Distribution",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 5 (6 - Class Distribution)"
+        },
+        {
+          "path": "mlp/down_syndrome/dataset_split.txt",
+          "kind": "experiment_text",
+          "label": "15 - Dataset Distribution After Splitting",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 14 (15 - Dataset Distribution After Splitting)"
+        },
+        {
+          "path": "mlp/down_syndrome/dataset_split.csv",
+          "kind": "experiment_table",
+          "label": "15 - Dataset Distribution After Splitting",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 14 (15 - Dataset Distribution After Splitting)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/dataset_split.png",
+          "kind": "experiment_chart",
+          "label": "15 - Dataset Distribution After Splitting",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 14 (15 - Dataset Distribution After Splitting)"
+        },
+        {
+          "path": "mlp/down_syndrome/augmentation_distribution.txt",
+          "kind": "experiment_text",
+          "label": "21 - Class Distribution After Augmentation",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 20 (21 - Class Distribution After Augmentation)"
+        },
+        {
+          "path": "mlp/down_syndrome/augmentation_distribution.csv",
+          "kind": "experiment_table",
+          "label": "21 - Class Distribution After Augmentation",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 20 (21 - Class Distribution After Augmentation)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/augmentation_distribution.png",
+          "kind": "experiment_chart",
+          "label": "21 - Class Distribution After Augmentation",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 20 (21 - Class Distribution After Augmentation)"
+        },
+        {
+          "path": "mlp/down_syndrome/baseline_results.txt",
+          "kind": "experiment_text",
+          "label": "26 - Baseline Model Evaluation",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 25 (26 - Baseline Model Evaluation)"
+        },
+        {
+          "path": "mlp/down_syndrome/baseline_results.csv",
+          "kind": "experiment_table",
+          "label": "26 - Baseline Model Evaluation",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 25 (26 - Baseline Model Evaluation)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/training_history_baseline.png",
+          "kind": "training_history_baseline",
+          "label": "27 - Baseline Learning Curve",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 26 (27 - Baseline Learning Curve)",
+          "note": "Kurva baseline"
+        },
+        {
+          "path": "mlp/down_syndrome/baseline_confusion_and_report.txt",
+          "kind": "experiment_text",
+          "label": "28 - Baseline Confusion Matrix and Classification Report",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 27 (28 - Baseline Confusion Matrix and Classification Report)"
+        },
+        {
+          "path": "mlp/down_syndrome/baseline_confusion_and_report.csv",
+          "kind": "experiment_table",
+          "label": "28 - Baseline Confusion Matrix and Classification Report",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 27 (28 - Baseline Confusion Matrix and Classification Report)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/baseline_confusion_and_report.png",
+          "kind": "experiment_chart",
+          "label": "28 - Baseline Confusion Matrix and Classification Report",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 27 (28 - Baseline Confusion Matrix and Classification Report)"
+        },
+        {
+          "path": "mlp/down_syndrome/hyperparameter_config.txt",
+          "kind": "experiment_text",
+          "label": "30 - Hyperparameter Experiment Configuration",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 29 (30 - Hyperparameter Experiment Configuration)"
+        },
+        {
+          "path": "mlp/down_syndrome/hyperparameter_config.csv",
+          "kind": "experiment_table",
+          "label": "30 - Hyperparameter Experiment Configuration",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 29 (30 - Hyperparameter Experiment Configuration)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/hyperparameter_comparison.txt",
+          "kind": "experiment_text",
+          "label": "33 - Hyperparameter Experiment Comparison",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 32 (33 - Hyperparameter Experiment Comparison)"
+        },
+        {
+          "path": "mlp/down_syndrome/hyperparameter_comparison.csv",
+          "kind": "experiment_table",
+          "label": "33 - Hyperparameter Experiment Comparison",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 32 (33 - Hyperparameter Experiment Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/hyperparameter_chart.png",
+          "kind": "experiment_chart",
+          "label": "34 - Hyperparameter Comparison Visualization",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 33 (34 - Hyperparameter Comparison Visualization)"
+        },
+        {
+          "path": "mlp/down_syndrome/resolution_comparison.txt",
+          "kind": "experiment_text",
+          "label": "37 - Image Resolution Experiment",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 36 (37 - Image Resolution Experiment)"
+        },
+        {
+          "path": "mlp/down_syndrome/resolution_comparison.csv",
+          "kind": "experiment_table",
+          "label": "37 - Image Resolution Experiment",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 36 (37 - Image Resolution Experiment)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/hog_comparison.txt",
+          "kind": "experiment_text",
+          "label": "40 - HOG-Based MLP Experiments",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 39 (40 - HOG-Based MLP Experiments)"
+        },
+        {
+          "path": "mlp/down_syndrome/hog_comparison.csv",
+          "kind": "experiment_table",
+          "label": "40 - HOG-Based MLP Experiments",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 39 (40 - HOG-Based MLP Experiments)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/hog_hyperparameter_config.txt",
+          "kind": "experiment_text",
+          "label": "41 - HOG Hyperparameter Experiment Configuration",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 40 (41 - HOG Hyperparameter Experiment Configuration)"
+        },
+        {
+          "path": "mlp/down_syndrome/hog_hyperparameter_config.csv",
+          "kind": "experiment_table",
+          "label": "41 - HOG Hyperparameter Experiment Configuration",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 40 (41 - HOG Hyperparameter Experiment Configuration)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/hog_hyperparameter_comparison.txt",
+          "kind": "experiment_text",
+          "label": "43 - HOG Hyperparameter Experiment Comparison",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 42 (43 - HOG Hyperparameter Experiment Comparison)"
+        },
+        {
+          "path": "mlp/down_syndrome/hog_hyperparameter_comparison.csv",
+          "kind": "experiment_table",
+          "label": "43 - HOG Hyperparameter Experiment Comparison",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 42 (43 - HOG Hyperparameter Experiment Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/hog_hyperparameter_chart.png",
+          "kind": "experiment_chart",
+          "label": "44 - HOG Experiment Visualization",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 43 (44 - HOG Experiment Visualization)"
+        },
+        {
+          "path": "mlp/down_syndrome/ablation_comparison.txt",
+          "kind": "experiment_text",
+          "label": "47 - Augmentation Ablation Comparison",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 46 (47 - Augmentation Ablation Comparison)"
+        },
+        {
+          "path": "mlp/down_syndrome/ablation_comparison.csv",
+          "kind": "experiment_table",
+          "label": "47 - Augmentation Ablation Comparison",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 46 (47 - Augmentation Ablation Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/ablation_chart.png",
+          "kind": "experiment_chart",
+          "label": "48 - Ablation Study Visualization",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 47 (48 - Ablation Study Visualization)"
+        },
+        {
+          "path": "mlp/down_syndrome/final_test_results.txt",
+          "kind": "experiment_text",
+          "label": "52 - Final Test Evaluation",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 51 (52 - Final Test Evaluation)"
+        },
+        {
+          "path": "mlp/down_syndrome/final_test_results.csv",
+          "kind": "experiment_table",
+          "label": "52 - Final Test Evaluation",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 51 (52 - Final Test Evaluation)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/classification_report.txt",
+          "kind": "classification_report",
+          "label": "53 - Final Classification Report and Confusion Matrix",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 52 (53 - Final Classification Report and Confusion Matrix)"
+        },
+        {
+          "path": "mlp/down_syndrome/classification_report.csv",
+          "kind": "classification_report_table",
+          "label": "53 - Final Classification Report and Confusion Matrix",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 52 (53 - Final Classification Report and Confusion Matrix)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/down_syndrome/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "53 - Final Classification Report and Confusion Matrix",
+          "source": "MLP_Down_Syndrome.ipynb :: cell index 52 (53 - Final Classification Report and Confusion Matrix)"
+        },
+        {
+          "path": "mlp/down_syndrome/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Ringkasan evaluasi dari notebook",
+          "source": "MLP_Down_Syndrome.ipynb"
+        }
+      ]
+    },
+    {
+      "architecture": "mlp",
+      "dataset": "batik",
+      "source": "MLP_Batik.ipynb",
+      "metrics": {
+        "accuracy": 0.1955,
+        "precision_macro": 0.1727,
+        "recall_macro": 0.197,
+        "f1_macro": 0.176,
+        "test_samples": 133,
+        "test_loss": 2.6552,
+        "metric_precision": "4 desimal dari output notebook"
+      },
+      "notes": [
+        "Learning curves yang disertakan adalah baseline, bukan kurva model final. Tabel diambil dari tampilan output notebook yang tersimpan; jika output terpotong, bagian hilang tidak direkonstruksi."
+      ],
+      "files": [
+        {
+          "path": "mlp/batik/class_distribution.txt",
+          "kind": "experiment_text",
+          "label": "6 - Class Distribution",
+          "source": "MLP_Batik.ipynb :: cell index 5 (6 - Class Distribution)"
+        },
+        {
+          "path": "mlp/batik/class_distribution.csv",
+          "kind": "experiment_table",
+          "label": "6 - Class Distribution",
+          "source": "MLP_Batik.ipynb :: cell index 5 (6 - Class Distribution)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/class_distribution.png",
+          "kind": "experiment_chart",
+          "label": "6 - Class Distribution",
+          "source": "MLP_Batik.ipynb :: cell index 5 (6 - Class Distribution)"
+        },
+        {
+          "path": "mlp/batik/dataset_split.txt",
+          "kind": "experiment_text",
+          "label": "16 - Dataset Distribution After Splitting",
+          "source": "MLP_Batik.ipynb :: cell index 15 (16 - Dataset Distribution After Splitting)"
+        },
+        {
+          "path": "mlp/batik/dataset_split.csv",
+          "kind": "experiment_table",
+          "label": "16 - Dataset Distribution After Splitting",
+          "source": "MLP_Batik.ipynb :: cell index 15 (16 - Dataset Distribution After Splitting)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/dataset_split.png",
+          "kind": "experiment_chart",
+          "label": "16 - Dataset Distribution After Splitting",
+          "source": "MLP_Batik.ipynb :: cell index 15 (16 - Dataset Distribution After Splitting)"
+        },
+        {
+          "path": "mlp/batik/augmentation_distribution.txt",
+          "kind": "experiment_text",
+          "label": "24 - Class Distribution After Augmentation",
+          "source": "MLP_Batik.ipynb :: cell index 23 (24 - Class Distribution After Augmentation)"
+        },
+        {
+          "path": "mlp/batik/augmentation_distribution.csv",
+          "kind": "experiment_table",
+          "label": "24 - Class Distribution After Augmentation",
+          "source": "MLP_Batik.ipynb :: cell index 23 (24 - Class Distribution After Augmentation)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/augmentation_distribution.png",
+          "kind": "experiment_chart",
+          "label": "24 - Class Distribution After Augmentation",
+          "source": "MLP_Batik.ipynb :: cell index 23 (24 - Class Distribution After Augmentation)"
+        },
+        {
+          "path": "mlp/batik/baseline_results.txt",
+          "kind": "experiment_text",
+          "label": "29 - Baseline Model Evaluation",
+          "source": "MLP_Batik.ipynb :: cell index 28 (29 - Baseline Model Evaluation)"
+        },
+        {
+          "path": "mlp/batik/baseline_results.csv",
+          "kind": "experiment_table",
+          "label": "29 - Baseline Model Evaluation",
+          "source": "MLP_Batik.ipynb :: cell index 28 (29 - Baseline Model Evaluation)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/training_history_baseline.png",
+          "kind": "training_history_baseline",
+          "label": "30 - Baseline Learning Curve",
+          "source": "MLP_Batik.ipynb :: cell index 29 (30 - Baseline Learning Curve)",
+          "note": "Kurva baseline"
+        },
+        {
+          "path": "mlp/batik/baseline_confusion_and_report.txt",
+          "kind": "experiment_text",
+          "label": "31 - Baseline Confusion Matrix and Classification Report",
+          "source": "MLP_Batik.ipynb :: cell index 30 (31 - Baseline Confusion Matrix and Classification Report)"
+        },
+        {
+          "path": "mlp/batik/baseline_confusion_and_report.csv",
+          "kind": "experiment_table",
+          "label": "31 - Baseline Confusion Matrix and Classification Report",
+          "source": "MLP_Batik.ipynb :: cell index 30 (31 - Baseline Confusion Matrix and Classification Report)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/baseline_confusion_and_report.png",
+          "kind": "experiment_chart",
+          "label": "31 - Baseline Confusion Matrix and Classification Report",
+          "source": "MLP_Batik.ipynb :: cell index 30 (31 - Baseline Confusion Matrix and Classification Report)"
+        },
+        {
+          "path": "mlp/batik/baseline_prediction_distribution.txt",
+          "kind": "experiment_text",
+          "label": "32 - Baseline Prediction Distribution",
+          "source": "MLP_Batik.ipynb :: cell index 31 (32 - Baseline Prediction Distribution)"
+        },
+        {
+          "path": "mlp/batik/baseline_prediction_distribution.csv",
+          "kind": "experiment_table",
+          "label": "32 - Baseline Prediction Distribution",
+          "source": "MLP_Batik.ipynb :: cell index 31 (32 - Baseline Prediction Distribution)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/baseline_prediction_distribution.png",
+          "kind": "experiment_chart",
+          "label": "32 - Baseline Prediction Distribution",
+          "source": "MLP_Batik.ipynb :: cell index 31 (32 - Baseline Prediction Distribution)"
+        },
+        {
+          "path": "mlp/batik/hyperparameter_config.txt",
+          "kind": "experiment_text",
+          "label": "34 - Hyperparameter Experiment Configuration",
+          "source": "MLP_Batik.ipynb :: cell index 33 (34 - Hyperparameter Experiment Configuration)"
+        },
+        {
+          "path": "mlp/batik/hyperparameter_config.csv",
+          "kind": "experiment_table",
+          "label": "34 - Hyperparameter Experiment Configuration",
+          "source": "MLP_Batik.ipynb :: cell index 33 (34 - Hyperparameter Experiment Configuration)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/hyperparameter_comparison.txt",
+          "kind": "experiment_text",
+          "label": "37 - Hyperparameter Experiment Comparison",
+          "source": "MLP_Batik.ipynb :: cell index 36 (37 - Hyperparameter Experiment Comparison)"
+        },
+        {
+          "path": "mlp/batik/hyperparameter_comparison.csv",
+          "kind": "experiment_table",
+          "label": "37 - Hyperparameter Experiment Comparison",
+          "source": "MLP_Batik.ipynb :: cell index 36 (37 - Hyperparameter Experiment Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/hyperparameter_chart.png",
+          "kind": "experiment_chart",
+          "label": "38 - Hyperparameter Comparison Visualization",
+          "source": "MLP_Batik.ipynb :: cell index 37 (38 - Hyperparameter Comparison Visualization)"
+        },
+        {
+          "path": "mlp/batik/resolution_comparison.txt",
+          "kind": "experiment_text",
+          "label": "41 - Image Resolution Experiment",
+          "source": "MLP_Batik.ipynb :: cell index 40 (41 - Image Resolution Experiment)"
+        },
+        {
+          "path": "mlp/batik/resolution_comparison.csv",
+          "kind": "experiment_table",
+          "label": "41 - Image Resolution Experiment",
+          "source": "MLP_Batik.ipynb :: cell index 40 (41 - Image Resolution Experiment)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/feature_comparison.txt",
+          "kind": "experiment_text",
+          "label": "45 - Feature Representation Experiments",
+          "source": "MLP_Batik.ipynb :: cell index 44 (45 - Feature Representation Experiments)"
+        },
+        {
+          "path": "mlp/batik/feature_comparison.csv",
+          "kind": "experiment_table",
+          "label": "45 - Feature Representation Experiments",
+          "source": "MLP_Batik.ipynb :: cell index 44 (45 - Feature Representation Experiments)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/lbp_hyperparameter_log.txt",
+          "kind": "experiment_text",
+          "label": "47 - LBP Hyperparameter Experiments",
+          "source": "MLP_Batik.ipynb :: cell index 46 (47 - LBP Hyperparameter Experiments)"
+        },
+        {
+          "path": "mlp/batik/comprehensive_experiment_comparison.txt",
+          "kind": "experiment_text",
+          "label": "48 - Comprehensive Experiment Comparison",
+          "source": "MLP_Batik.ipynb :: cell index 47 (48 - Comprehensive Experiment Comparison)"
+        },
+        {
+          "path": "mlp/batik/comprehensive_experiment_comparison.csv",
+          "kind": "experiment_table",
+          "label": "48 - Comprehensive Experiment Comparison",
+          "source": "MLP_Batik.ipynb :: cell index 47 (48 - Comprehensive Experiment Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/lbp_hyperparameter_chart.png",
+          "kind": "experiment_chart",
+          "label": "49 - LBP Hyperparameter Performance Visualization",
+          "source": "MLP_Batik.ipynb :: cell index 48 (49 - LBP Hyperparameter Performance Visualization)"
+        },
+        {
+          "path": "mlp/batik/ablation_config.txt",
+          "kind": "experiment_text",
+          "label": "50 - Ablation Study Data Preparation",
+          "source": "MLP_Batik.ipynb :: cell index 49 (50 - Ablation Study Data Preparation)"
+        },
+        {
+          "path": "mlp/batik/ablation_comparison.txt",
+          "kind": "experiment_text",
+          "label": "52 - Augmentation Ablation Study Comparison",
+          "source": "MLP_Batik.ipynb :: cell index 51 (52 - Augmentation Ablation Study Comparison)"
+        },
+        {
+          "path": "mlp/batik/ablation_comparison.csv",
+          "kind": "experiment_table",
+          "label": "52 - Augmentation Ablation Study Comparison",
+          "source": "MLP_Batik.ipynb :: cell index 51 (52 - Augmentation Ablation Study Comparison)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/ablation_chart.png",
+          "kind": "experiment_chart",
+          "label": "53 - Augmentation Ablation Visualization",
+          "source": "MLP_Batik.ipynb :: cell index 52 (53 - Augmentation Ablation Visualization)"
+        },
+        {
+          "path": "mlp/batik/final_selection.txt",
+          "kind": "experiment_text",
+          "label": "54 - Final Model Selection",
+          "source": "MLP_Batik.ipynb :: cell index 53 (54 - Final Model Selection)"
+        },
+        {
+          "path": "mlp/batik/final_test_results.txt",
+          "kind": "experiment_text",
+          "label": "56 - Final MLP Batik Evaluation",
+          "source": "MLP_Batik.ipynb :: cell index 55 (56 - Final MLP Batik Evaluation)"
+        },
+        {
+          "path": "mlp/batik/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "57 - Final Testing Confusion Matrix",
+          "source": "MLP_Batik.ipynb :: cell index 56 (57 - Final Testing Confusion Matrix)"
+        },
+        {
+          "path": "mlp/batik/classification_report.txt",
+          "kind": "classification_report",
+          "label": "60 - Final Classification Report Formatting",
+          "source": "MLP_Batik.ipynb :: cell index 59 (60 - Final Classification Report Formatting)"
+        },
+        {
+          "path": "mlp/batik/classification_report.csv",
+          "kind": "classification_report_table",
+          "label": "60 - Final Classification Report Formatting",
+          "source": "MLP_Batik.ipynb :: cell index 59 (60 - Final Classification Report Formatting)",
+          "note": "Tabel yang terlihat pada output tersimpan; presisi sesuai tampilan."
+        },
+        {
+          "path": "mlp/batik/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Ringkasan evaluasi dari notebook",
+          "source": "MLP_Batik.ipynb"
+        }
+      ]
+    },
+    {
+      "architecture": "mobilenetv2",
+      "dataset": "flora",
+      "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Dila.zip",
+      "metrics": {
+        "accuracy": 0.9,
+        "precision_macro": 0.925,
+        "recall_macro": 0.9,
+        "f1_macro": 0.8971428571428571,
+        "test_samples": 30,
+        "test_loss": 0.4440143406391144,
+        "metric_precision": "Presisi JSON asli"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "mobilenetv2/flora/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Dila.zip :: Dataset_Dila/test_evaluation.json"
+        },
+        {
+          "path": "mobilenetv2/flora/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Dila.zip :: Dataset_Dila/classification_report_bunga.txt"
+        },
+        {
+          "path": "mobilenetv2/flora/class_names.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Dila.zip :: Dataset_Dila/class_names.json"
+        },
+        {
+          "path": "mobilenetv2/flora/dataset_split.json",
+          "kind": "metadata",
+          "label": "Pembagian dataset",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Dila.zip :: Dataset_Dila/dataset_split.json"
+        },
+        {
+          "path": "mobilenetv2/flora/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Dila.zip :: Dataset_Dila/preprocessing_config.json"
+        },
+        {
+          "path": "mobilenetv2/flora/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix test",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Dila.zip :: Dataset_Dila/confusion_matrix_bunga.png"
+        },
+        {
+          "path": "mobilenetv2/flora/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Dila.zip :: Dataset_Dila/training_history_bunga.png"
+        }
+      ]
+    },
+    {
+      "architecture": "mobilenetv2",
+      "dataset": "cats_dogs",
+      "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Rafina.zip",
+      "metrics": {
+        "accuracy": 0.95652174949646,
+        "precision_macro": 0.96,
+        "recall_macro": 0.9565217391304348,
+        "f1_macro": 0.956439393939394,
+        "test_samples": 138,
+        "test_loss": 0.11023017764091492,
+        "metric_precision": "Presisi JSON asli"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "mobilenetv2/cats_dogs/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Rafina.zip :: Dataset_Rafina/test_evaluation.json"
+        },
+        {
+          "path": "mobilenetv2/cats_dogs/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Rafina.zip :: Dataset_Rafina/classification_report_cats_dogs.txt"
+        },
+        {
+          "path": "mobilenetv2/cats_dogs/class_names.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Rafina.zip :: Dataset_Rafina/class_names.json"
+        },
+        {
+          "path": "mobilenetv2/cats_dogs/dataset_split.json",
+          "kind": "metadata",
+          "label": "Pembagian dataset",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Rafina.zip :: Dataset_Rafina/dataset_split.json"
+        },
+        {
+          "path": "mobilenetv2/cats_dogs/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Rafina.zip :: Dataset_Rafina/preprocessing_config.json"
+        },
+        {
+          "path": "mobilenetv2/cats_dogs/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix test",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Rafina.zip :: Dataset_Rafina/confusion_matrix_cats_dogs.png"
+        },
+        {
+          "path": "mobilenetv2/cats_dogs/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Rafina.zip :: Dataset_Rafina/training_history_cats_dogs.png"
+        }
+      ]
+    },
+    {
+      "architecture": "mobilenetv2",
+      "dataset": "down_syndrome",
+      "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Naura.zip",
+      "metrics": {
+        "accuracy": 0.87,
+        "precision_macro": 0.8737,
+        "recall_macro": 0.87,
+        "f1_macro": 0.8697,
+        "test_samples": 300,
+        "test_loss": 0.3308,
+        "metric_precision": "Macro metrics: 4 desimal dari classification report"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "mobilenetv2/down_syndrome/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Naura.zip :: Dataset_Naura/training_metrics.json"
+        },
+        {
+          "path": "mobilenetv2/down_syndrome/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Naura.zip :: Dataset_Naura/classification_report_downsyndrome.txt"
+        },
+        {
+          "path": "mobilenetv2/down_syndrome/class_names.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Naura.zip :: Dataset_Naura/class_names.json"
+        },
+        {
+          "path": "mobilenetv2/down_syndrome/dataset_split.json",
+          "kind": "metadata",
+          "label": "Pembagian dataset",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Naura.zip :: Dataset_Naura/dataset_split.json"
+        },
+        {
+          "path": "mobilenetv2/down_syndrome/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Naura.zip :: Dataset_Naura/preprocessing_config.json"
+        },
+        {
+          "path": "mobilenetv2/down_syndrome/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix test",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Naura.zip :: Dataset_Naura/confusion_matrix_downsyndrome.png"
+        },
+        {
+          "path": "mobilenetv2/down_syndrome/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Naura.zip :: Dataset_Naura/training_history_downsyndrome.png"
+        }
+      ]
+    },
+    {
+      "architecture": "mobilenetv2",
+      "dataset": "batik",
+      "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Resti.zip",
+      "metrics": {
+        "accuracy": 0.29729729890823364,
+        "precision_macro": 0.34388601594483953,
+        "recall_macro": 0.3008928571428572,
+        "f1_macro": 0.29738608613608614,
+        "test_samples": 148,
+        "test_loss": 2.450336217880249,
+        "metric_precision": "Presisi JSON asli"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "mobilenetv2/batik/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Resti.zip :: Dataset_Resti/test_evaluation.json"
+        },
+        {
+          "path": "mobilenetv2/batik/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Resti.zip :: Dataset_Resti/classification_report_batik.txt"
+        },
+        {
+          "path": "mobilenetv2/batik/class_names.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Resti.zip :: Dataset_Resti/class_names.json"
+        },
+        {
+          "path": "mobilenetv2/batik/dataset_split.json",
+          "kind": "metadata",
+          "label": "Pembagian dataset",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Resti.zip :: Dataset_Resti/dataset_split.json"
+        },
+        {
+          "path": "mobilenetv2/batik/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Resti.zip :: Dataset_Resti/preprocessing_config.json"
+        },
+        {
+          "path": "mobilenetv2/batik/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix test",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Resti.zip :: Dataset_Resti/confusion_matrix_batik.png"
+        },
+        {
+          "path": "mobilenetv2/batik/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "Rafina-MobileNetV2-20261228T114040Z-1-001(1).zip :: Rafina-MobileNetV2/Dataset_Resti.zip :: Dataset_Resti/training_history_batik.png"
+        }
+      ]
+    },
+    {
+      "architecture": "vgg16",
+      "dataset": "flora",
+      "source": "VGG16_BungaAudio_Dila.zip",
+      "metrics": {
+        "accuracy": 0.875,
+        "precision_macro": 0.91,
+        "recall_macro": 0.88,
+        "f1_macro": 0.88,
+        "test_samples": 40,
+        "test_loss": 0.3824,
+        "metric_precision": "Macro metrics: 2 desimal dari laporan asli"
+      },
+      "notes": [
+        "README integrasi: evaluasi dilaporkan pada epoch 30, checkpoint .h5 pada epoch 26; metrik tidak diverifikasi ulang pada checkpoint deployment."
+      ],
+      "files": [
+        {
+          "path": "vgg16/flora/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "VGG16_BungaAudio_Dila.zip :: evaluation_metrics.json"
+        },
+        {
+          "path": "vgg16/flora/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "VGG16_BungaAudio_Dila.zip :: classification_report.txt",
+          "note": "README integrasi: evaluasi dilaporkan pada epoch 30, checkpoint .h5 pada epoch 26; metrik tidak diverifikasi ulang pada checkpoint deployment."
+        },
+        {
+          "path": "vgg16/flora/class_indices.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "VGG16_BungaAudio_Dila.zip :: class_indices.json",
+          "note": "README integrasi: evaluasi dilaporkan pada epoch 30, checkpoint .h5 pada epoch 26; metrik tidak diverifikasi ulang pada checkpoint deployment."
+        },
+        {
+          "path": "vgg16/flora/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "VGG16_BungaAudio_Dila.zip :: preprocessing_config.json",
+          "note": "README integrasi: evaluasi dilaporkan pada epoch 30, checkpoint .h5 pada epoch 26; metrik tidak diverifikasi ulang pada checkpoint deployment."
+        },
+        {
+          "path": "vgg16/flora/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix laporan",
+          "source": "VGG16_BungaAudio_Dila.zip :: confusion_dila.png",
+          "note": "README integrasi: evaluasi dilaporkan pada epoch 30, checkpoint .h5 pada epoch 26; metrik tidak diverifikasi ulang pada checkpoint deployment."
+        },
+        {
+          "path": "vgg16/flora/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "VGG16_BungaAudio_Dila.zip :: history_dila.png",
+          "note": "README integrasi: evaluasi dilaporkan pada epoch 30, checkpoint .h5 pada epoch 26; metrik tidak diverifikasi ulang pada checkpoint deployment."
+        }
+      ]
+    },
+    {
+      "architecture": "vgg16",
+      "dataset": "cats_dogs",
+      "source": "VGG16_CatsDogs_Rafina.zip",
+      "metrics": {
+        "accuracy": 0.8116,
+        "precision_macro": 0.81,
+        "recall_macro": 0.81,
+        "f1_macro": 0.81,
+        "test_samples": 138,
+        "test_loss": 0.3854,
+        "metric_precision": "Macro metrics: 2 desimal dari laporan asli"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "vgg16/cats_dogs/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "VGG16_CatsDogs_Rafina.zip :: evaluation_metrics.json"
+        },
+        {
+          "path": "vgg16/cats_dogs/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "VGG16_CatsDogs_Rafina.zip :: classification_report.txt"
+        },
+        {
+          "path": "vgg16/cats_dogs/class_indices.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "VGG16_CatsDogs_Rafina.zip :: class_indices.json"
+        },
+        {
+          "path": "vgg16/cats_dogs/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "VGG16_CatsDogs_Rafina.zip :: preprocessing_config.json"
+        },
+        {
+          "path": "vgg16/cats_dogs/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix laporan",
+          "source": "VGG16_CatsDogs_Rafina.zip :: confusion_cats_dogs.png"
+        },
+        {
+          "path": "vgg16/cats_dogs/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "VGG16_CatsDogs_Rafina.zip :: history_cats_dogs.png"
+        }
+      ]
+    },
+    {
+      "architecture": "vgg16",
+      "dataset": "down_syndrome",
+      "source": "VGG16_DownSyndrome_Naura.zip",
+      "metrics": {
+        "accuracy": 0.8975,
+        "precision_macro": 0.9,
+        "recall_macro": 0.9,
+        "f1_macro": 0.9,
+        "test_samples": 400,
+        "test_loss": 0.2708,
+        "metric_precision": "Macro metrics: 2 desimal dari laporan asli"
+      },
+      "notes": [
+        "Confusion matrix pada sumber dinyatakan estimasi; jangan dipresentasikan sebagai hasil hitung aktual."
+      ],
+      "files": [
+        {
+          "path": "vgg16/down_syndrome/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli (agregat)",
+          "source": "VGG16_DownSyndrome_Naura.zip :: evaluation_metrics.json",
+          "note": "Entri verifikasi individu tidak disertakan."
+        },
+        {
+          "path": "vgg16/down_syndrome/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "VGG16_DownSyndrome_Naura.zip :: classification_report.txt"
+        },
+        {
+          "path": "vgg16/down_syndrome/class_indices.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "VGG16_DownSyndrome_Naura.zip :: class_indices.json"
+        },
+        {
+          "path": "vgg16/down_syndrome/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "VGG16_DownSyndrome_Naura.zip :: preprocessing_config.json"
+        },
+        {
+          "path": "vgg16/down_syndrome/confusion_matrix_estimate.png",
+          "kind": "confusion_matrix_estimate",
+          "label": "Confusion matrix (ESTIMASI)",
+          "source": "VGG16_DownSyndrome_Naura.zip :: confusion_downsyndrome.png",
+          "note": "Confusion matrix pada sumber dinyatakan estimasi; jangan dipresentasikan sebagai hasil hitung aktual."
+        },
+        {
+          "path": "vgg16/down_syndrome/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "VGG16_DownSyndrome_Naura.zip :: history_downsyndrome.png"
+        }
+      ]
+    },
+    {
+      "architecture": "vgg16",
+      "dataset": "batik",
+      "source": "VGG16_MotifBatik_Resti.zip",
+      "metrics": {
+        "accuracy": 0.2629,
+        "precision_macro": 0.3,
+        "recall_macro": 0.27,
+        "f1_macro": 0.27,
+        "test_samples": 194,
+        "test_loss": 2.4836,
+        "metric_precision": "Macro metrics: 2 desimal dari laporan asli"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "vgg16/batik/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "VGG16_MotifBatik_Resti.zip :: evaluation_metrics.json"
+        },
+        {
+          "path": "vgg16/batik/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "VGG16_MotifBatik_Resti.zip :: classification_report.txt"
+        },
+        {
+          "path": "vgg16/batik/class_indices.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "VGG16_MotifBatik_Resti.zip :: class_indices.json"
+        },
+        {
+          "path": "vgg16/batik/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "VGG16_MotifBatik_Resti.zip :: preprocessing_config.json"
+        },
+        {
+          "path": "vgg16/batik/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix laporan",
+          "source": "VGG16_MotifBatik_Resti.zip :: confusion_batik.png"
+        },
+        {
+          "path": "vgg16/batik/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "VGG16_MotifBatik_Resti.zip :: history_batik.png"
+        }
+      ]
+    },
+    {
+      "architecture": "cnn",
+      "dataset": "flora",
+      "source": "Hasil CNN(1).zip",
+      "metrics": {
+        "accuracy": 0.10000000149011612,
+        "precision_macro": 0.01,
+        "recall_macro": 0.1,
+        "f1_macro": 0.02,
+        "test_samples": 30,
+        "test_loss": 2.298887014389038,
+        "metric_precision": "Macro metrics: 2 desimal dari classification report"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "cnn/flora/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "Hasil CNN(1).zip :: hasil_dila/hasil_evaluasi.json"
+        },
+        {
+          "path": "cnn/flora/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "Hasil CNN(1).zip :: hasil_dila/classification_report.txt"
+        },
+        {
+          "path": "cnn/flora/class_names.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "Hasil CNN(1).zip :: hasil_dila/class_names.json"
+        },
+        {
+          "path": "cnn/flora/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "Hasil CNN(1).zip :: hasil_dila/preprocessing_config.json"
+        },
+        {
+          "path": "cnn/flora/training_history.csv",
+          "kind": "training_table",
+          "label": "Riwayat training",
+          "source": "Hasil CNN(1).zip :: hasil_dila/riwayat_training.csv"
+        },
+        {
+          "path": "cnn/flora/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix test",
+          "source": "Hasil CNN(1).zip :: hasil_dila/confusion_matrix_dila.png"
+        },
+        {
+          "path": "cnn/flora/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "Hasil CNN(1).zip :: hasil_dila/training_history_dila.png"
+        }
+      ]
+    },
+    {
+      "architecture": "cnn",
+      "dataset": "cats_dogs",
+      "source": "Hasil CNN(1).zip",
+      "metrics": {
+        "accuracy": 0.5652173757553101,
+        "precision_macro": 0.57,
+        "recall_macro": 0.57,
+        "f1_macro": 0.56,
+        "test_samples": 138,
+        "test_loss": 0.697367787361145,
+        "metric_precision": "Macro metrics: 2 desimal dari classification report"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "cnn/cats_dogs/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "Hasil CNN(1).zip :: hasil_rafina/hasil_evaluasi.json"
+        },
+        {
+          "path": "cnn/cats_dogs/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "Hasil CNN(1).zip :: hasil_rafina/classification_report.txt"
+        },
+        {
+          "path": "cnn/cats_dogs/class_names.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "Hasil CNN(1).zip :: hasil_rafina/class_names.json"
+        },
+        {
+          "path": "cnn/cats_dogs/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "Hasil CNN(1).zip :: hasil_rafina/preprocessing_config.json"
+        },
+        {
+          "path": "cnn/cats_dogs/training_history.csv",
+          "kind": "training_table",
+          "label": "Riwayat training",
+          "source": "Hasil CNN(1).zip :: hasil_rafina/riwayat_training.csv"
+        },
+        {
+          "path": "cnn/cats_dogs/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix test",
+          "source": "Hasil CNN(1).zip :: hasil_rafina/confusion_matrix_rafina.png"
+        },
+        {
+          "path": "cnn/cats_dogs/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "Hasil CNN(1).zip :: hasil_rafina/training_history_rafina.png"
+        }
+      ]
+    },
+    {
+      "architecture": "cnn",
+      "dataset": "down_syndrome",
+      "source": "Hasil CNN(1).zip",
+      "metrics": {
+        "accuracy": 0.6933333277702332,
+        "precision_macro": 0.69,
+        "recall_macro": 0.69,
+        "f1_macro": 0.69,
+        "test_samples": 300,
+        "test_loss": 0.5864114165306091,
+        "metric_precision": "Macro metrics: 2 desimal dari classification report"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "cnn/down_syndrome/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "Hasil CNN(1).zip :: hasil_naura/hasil_evaluasi.json"
+        },
+        {
+          "path": "cnn/down_syndrome/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "Hasil CNN(1).zip :: hasil_naura/classification_report.txt"
+        },
+        {
+          "path": "cnn/down_syndrome/class_names.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "Hasil CNN(1).zip :: hasil_naura/class_names.json"
+        },
+        {
+          "path": "cnn/down_syndrome/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "Hasil CNN(1).zip :: hasil_naura/preprocessing_config.json"
+        },
+        {
+          "path": "cnn/down_syndrome/training_history.csv",
+          "kind": "training_table",
+          "label": "Riwayat training",
+          "source": "Hasil CNN(1).zip :: hasil_naura/riwayat_training.csv"
+        },
+        {
+          "path": "cnn/down_syndrome/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix test",
+          "source": "Hasil CNN(1).zip :: hasil_naura/confusion_matrix_naura.png"
+        },
+        {
+          "path": "cnn/down_syndrome/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "Hasil CNN(1).zip :: hasil_naura/training_history_naura.png"
+        }
+      ]
+    },
+    {
+      "architecture": "cnn",
+      "dataset": "batik",
+      "source": "Hasil CNN(1).zip",
+      "metrics": {
+        "accuracy": 0.12162162363529205,
+        "precision_macro": 0.07,
+        "recall_macro": 0.12,
+        "f1_macro": 0.09,
+        "test_samples": 148,
+        "test_loss": 2.951275587081909,
+        "metric_precision": "Macro metrics: 2 desimal dari classification report"
+      },
+      "notes": [],
+      "files": [
+        {
+          "path": "cnn/batik/evaluation_metrics.json",
+          "kind": "metadata",
+          "label": "Evaluasi asli",
+          "source": "Hasil CNN(1).zip :: hasil_batik/hasil_evaluasi.json"
+        },
+        {
+          "path": "cnn/batik/classification_report.txt",
+          "kind": "classification_report",
+          "label": "Classification report test",
+          "source": "Hasil CNN(1).zip :: hasil_batik/classification_report.txt"
+        },
+        {
+          "path": "cnn/batik/class_names.json",
+          "kind": "metadata",
+          "label": "Urutan kelas",
+          "source": "Hasil CNN(1).zip :: hasil_batik/class_names.json"
+        },
+        {
+          "path": "cnn/batik/preprocessing_config.json",
+          "kind": "metadata",
+          "label": "Preprocessing",
+          "source": "Hasil CNN(1).zip :: hasil_batik/preprocessing_config.json"
+        },
+        {
+          "path": "cnn/batik/training_history.csv",
+          "kind": "training_table",
+          "label": "Riwayat training",
+          "source": "Hasil CNN(1).zip :: hasil_batik/riwayat_training.csv"
+        },
+        {
+          "path": "cnn/batik/confusion_matrix.png",
+          "kind": "confusion_matrix",
+          "label": "Confusion matrix test",
+          "source": "Hasil CNN(1).zip :: hasil_batik/confusion_matrix_batik.png"
+        },
+        {
+          "path": "cnn/batik/training_history.png",
+          "kind": "training_history",
+          "label": "Learning curves",
+          "source": "Hasil CNN(1).zip :: hasil_batik/training_history_batik.png"
+        }
+      ]
+    }
+  ]
+}

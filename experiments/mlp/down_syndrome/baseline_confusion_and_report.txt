@@ -1,0 +1,5 @@
+              precision    recall  f1-score  support
+downSyndrome   0.688235  0.785235  0.733542    149.0
+healthy        0.751938  0.646667  0.695341    150.0
+macro avg      0.720087  0.715951  0.714441    299.0
+weighted avg   0.720193  0.715719  0.714378    299.0

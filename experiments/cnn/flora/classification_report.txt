@@ -1,0 +1,16 @@
+              precision    recall  f1-score   support
+
+    alamanda       0.00      0.00      0.00         3
+     anggrek       0.00      0.00      0.00         3
+      dahlia       0.00      0.00      0.00         3
+      krisan       0.00      0.00      0.00         3
+        lily       0.00      0.00      0.00         3
+    matahari       0.10      1.00      0.18         3
+       mawar       0.00      0.00      0.00         3
+      melati       0.00      0.00      0.00         3
+     teratai       0.00      0.00      0.00         3
+       tulip       0.00      0.00      0.00         3
+
+    accuracy                           0.10        30
+   macro avg       0.01      0.10      0.02        30
+weighted avg       0.01      0.10      0.02        30

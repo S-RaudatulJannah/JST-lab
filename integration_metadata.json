@@ -1,0 +1,1102 @@
+{
+    "models": [
+        {
+            "architecture": "mlp",
+            "architecture_name": "MLP",
+            "dataset": "flora",
+            "dataset_name": "Flora Vokal",
+            "input_type": "audio",
+            "input_shape": [
+                3666
+            ],
+            "num_classes": 10,
+            "labels": [
+                "alamanda",
+                "anggrek",
+                "dahlia",
+                "krisan",
+                "lily",
+                "matahari",
+                "mawar",
+                "melati",
+                "teratai",
+                "tulip"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\mlp\\flora\\model.keras",
+            "model_size_mb": 0.9261,
+            "scaler_path": "models\\mlp\\flora\\scaler.pkl",
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "sample_rate": 16000,
+                "duration": 1.5,
+                "target_length": 24000,
+                "top_db": 20,
+                "trim_frame_length": 2048,
+                "trim_hop_length": 512,
+                "n_mfcc": 13,
+                "n_fft": 512,
+                "hop_length": 256,
+                "n_mels": 128,
+                "center": true,
+                "n_frames": 94,
+                "n_features": 3666,
+                "num_classes": 10,
+                "classes": [
+                    "alamanda",
+                    "anggrek",
+                    "dahlia",
+                    "krisan",
+                    "lily",
+                    "matahari",
+                    "mawar",
+                    "melati",
+                    "teratai",
+                    "tulip"
+                ]
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "mlp",
+            "architecture_name": "MLP",
+            "dataset": "cats_dogs",
+            "dataset_name": "Cats and Dogs",
+            "input_type": "image",
+            "input_shape": [
+                1764
+            ],
+            "num_classes": 2,
+            "labels": [
+                "cats",
+                "dogs"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\mlp\\cats_dogs\\model.keras",
+            "model_size_mb": 1.3461,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "dataset": "Cats and Dogs",
+                "architecture": "MLP",
+                "image_width": 64,
+                "image_height": 64,
+                "color_mode": "RGB",
+                "exif_transpose": true,
+                "resize_interpolation": "BILINEAR",
+                "pixel_divisor": 255.0,
+                "dtype": "float32",
+                "feature_extraction": "HOG",
+                "hog_color_mode": "grayscale",
+                "hog": {
+                    "orientations": 9,
+                    "pixels_per_cell": [
+                        8,
+                        8
+                    ],
+                    "cells_per_block": [
+                        2,
+                        2
+                    ],
+                    "block_norm": "L2-Hys",
+                    "feature_vector": true,
+                    "transform_sqrt": false,
+                    "channel_axis": null,
+                    "visualize": false
+                },
+                "input_dim": 1764,
+                "num_classes": 2,
+                "class_names": [
+                    "cats",
+                    "dogs"
+                ],
+                "standard_scaler": false,
+                "augmentation": false,
+                "model_config": {
+                    "hidden_layers": [
+                        64,
+                        32
+                    ],
+                    "activation": "relu",
+                    "optimizer": "adam",
+                    "learning_rate": 0.001,
+                    "batch_size": 32,
+                    "dropout_rate": 0.5,
+                    "l2_strength": 0.0
+                },
+                "library_versions": {
+                    "tensorflow": "2.22.0",
+                    "numpy": "2.4.6",
+                    "scikit_learn": "1.6.1",
+                    "scikit_image": "0.25.2",
+                    "pillow": "13.0.0"
+                }
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "mlp",
+            "architecture_name": "MLP",
+            "dataset": "down_syndrome",
+            "dataset_name": "Down Syndrome",
+            "input_type": "image",
+            "input_shape": [
+                1764
+            ],
+            "num_classes": 2,
+            "labels": [
+                "downSyndrome",
+                "healthy"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\mlp\\down_syndrome\\model.keras",
+            "model_size_mb": 1.342,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "dataset": "Down Syndrome",
+                "architecture": "MLP",
+                "intended_use": "Academic dataset classification only",
+                "image_width": 64,
+                "image_height": 64,
+                "color_mode": "RGB",
+                "exif_transpose": true,
+                "transparent_background_rgba": [
+                    255,
+                    255,
+                    255,
+                    255
+                ],
+                "resize_interpolation": "BILINEAR",
+                "pixel_divisor": 255.0,
+                "dtype": "float32",
+                "feature_extraction": "HOG",
+                "hog_color_mode": "grayscale",
+                "hog": {
+                    "orientations": 9,
+                    "pixels_per_cell": [
+                        8,
+                        8
+                    ],
+                    "cells_per_block": [
+                        2,
+                        2
+                    ],
+                    "block_norm": "L2-Hys",
+                    "feature_vector": true,
+                    "transform_sqrt": false,
+                    "channel_axis": null,
+                    "visualize": false
+                },
+                "input_dim": 1764,
+                "num_classes": 2,
+                "class_names": [
+                    "downSyndrome",
+                    "healthy"
+                ],
+                "standard_scaler": false,
+                "augmentation": true,
+                "model_config": {
+                    "hidden_layers": [
+                        64,
+                        32
+                    ],
+                    "activation": "relu",
+                    "optimizer": "adam",
+                    "learning_rate": 0.0003,
+                    "batch_size": 32,
+                    "dropout_rate": 0.0,
+                    "l2_strength": 0.0
+                },
+                "library_versions": {
+                    "tensorflow": "2.22.0",
+                    "numpy": "2.4.6",
+                    "scikit_learn": "1.6.1",
+                    "scikit_image": "0.25.2",
+                    "pillow": "13.0.0"
+                }
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "mlp",
+            "architecture_name": "MLP",
+            "dataset": "batik",
+            "dataset_name": "Motif Batik",
+            "input_type": "image",
+            "input_shape": [
+                54
+            ],
+            "num_classes": 20,
+            "labels": [
+                "batik-bali",
+                "batik-betawi",
+                "batik-celup",
+                "batik-cendrawasih",
+                "batik-ceplok",
+                "batik-ciamis",
+                "batik-garutan",
+                "batik-gentongan",
+                "batik-kawung",
+                "batik-keraton",
+                "batik-lasem",
+                "batik-megamendung",
+                "batik-parang",
+                "batik-pekalongan",
+                "batik-priangan",
+                "batik-sekar",
+                "batik-sidoluhur",
+                "batik-sidomukti",
+                "batik-sogan",
+                "batik-tambal"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\mlp\\batik\\model.keras",
+            "model_size_mb": 0.1004,
+            "scaler_path": "models\\mlp\\batik\\scaler.pkl",
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "dataset": "Batik",
+                "architecture": "MLP",
+                "experiment": "lbp_dropout_0_2",
+                "image_width": 64,
+                "image_height": 64,
+                "color_channels": 3,
+                "color_mode": "RGB",
+                "resize_interpolation": "bilinear",
+                "first_frame_only": true,
+                "exif_transpose": true,
+                "alpha_background": [
+                    255,
+                    255,
+                    255
+                ],
+                "pixel_divisor": 255.0,
+                "dtype": "float32",
+                "feature_type": "LBP",
+                "lbp": {
+                    "method": "uniform",
+                    "scales": [
+                        {
+                            "points": 8,
+                            "radius": 1,
+                            "histogram_bins": 10
+                        },
+                        {
+                            "points": 16,
+                            "radius": 2,
+                            "histogram_bins": 18
+                        },
+                        {
+                            "points": 24,
+                            "radius": 3,
+                            "histogram_bins": 26
+                        }
+                    ],
+                    "grayscale_conversion": "skimage.color.rgb2gray",
+                    "grayscale_dtype": "uint8",
+                    "grayscale_quantization": "round_clip_0_255",
+                    "histogram_normalization": "L1_per_scale",
+                    "histogram_epsilon": 1e-08,
+                    "concatenation_order": "scales_ordered"
+                },
+                "input_dim": 54,
+                "standardization": "StandardScaler",
+                "num_classes": 20,
+                "class_names": [
+                    "batik-bali",
+                    "batik-betawi",
+                    "batik-celup",
+                    "batik-cendrawasih",
+                    "batik-ceplok",
+                    "batik-ciamis",
+                    "batik-garutan",
+                    "batik-gentongan",
+                    "batik-kawung",
+                    "batik-keraton",
+                    "batik-lasem",
+                    "batik-megamendung",
+                    "batik-parang",
+                    "batik-pekalongan",
+                    "batik-priangan",
+                    "batik-sekar",
+                    "batik-sidoluhur",
+                    "batik-sidomukti",
+                    "batik-sogan",
+                    "batik-tambal"
+                ],
+                "class_mapping": {
+                    "0": "batik-bali",
+                    "1": "batik-betawi",
+                    "2": "batik-celup",
+                    "3": "batik-cendrawasih",
+                    "4": "batik-ceplok",
+                    "5": "batik-ciamis",
+                    "6": "batik-garutan",
+                    "7": "batik-gentongan",
+                    "8": "batik-kawung",
+                    "9": "batik-keraton",
+                    "10": "batik-lasem",
+                    "11": "batik-megamendung",
+                    "12": "batik-parang",
+                    "13": "batik-pekalongan",
+                    "14": "batik-priangan",
+                    "15": "batik-sekar",
+                    "16": "batik-sidoluhur",
+                    "17": "batik-sidomukti",
+                    "18": "batik-sogan",
+                    "19": "batik-tambal"
+                },
+                "model_config": {
+                    "hidden_layers": [
+                        64,
+                        32
+                    ],
+                    "activation": "relu",
+                    "optimizer": "adam",
+                    "learning_rate": 0.001,
+                    "batch_size": 32,
+                    "dropout_rate": 0.2,
+                    "l2_strength": 0.0
+                },
+                "training_augmentation": {
+                    "enabled": true,
+                    "horizontal_flip": true,
+                    "rotation_degrees": 10
+                },
+                "inference_augmentation": false,
+                "dataset_split": {
+                    "train_original": 658,
+                    "train_augmented": 1974,
+                    "validation": 130,
+                    "testing": 133
+                },
+                "evaluation": {
+                    "model": "lbp_dropout_0_2",
+                    "feature_type": "LBP",
+                    "augmentation": true,
+                    "training_samples": 1974,
+                    "testing_samples": 133,
+                    "test_accuracy": 0.1954887218,
+                    "test_macro_precision": 0.1726501035,
+                    "test_macro_recall": 0.1969642857,
+                    "test_macro_f1": 0.1760306934,
+                    "test_ce": 2.6552009626,
+                    "correct_predictions": 26,
+                    "incorrect_predictions": 107,
+                    "predicted_classes": 20,
+                    "parameters": 6260,
+                    "preprocessing_time": 9.110469988,
+                    "inference_time": 0.012773078,
+                    "average_inference_ms": 0.0960381805
+                },
+                "library_versions": {
+                    "python": "3.13.18",
+                    "tensorflow": "2.22.0",
+                    "numpy": "2.4.6",
+                    "scikit_learn": "1.6.1",
+                    "scikit_image": "0.25.2",
+                    "pillow": "13.0.0"
+                }
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "mobilenetv2",
+            "architecture_name": "MobileNetV2",
+            "dataset": "flora",
+            "dataset_name": "Flora Vokal",
+            "input_type": "audio",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "num_classes": 10,
+            "labels": [
+                "alamanda",
+                "anggrek",
+                "dahlia",
+                "krisan",
+                "lily",
+                "matahari",
+                "mawar",
+                "melati",
+                "teratai",
+                "tulip"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\mobilenetv2\\flora\\model.keras",
+            "model_size_mb": 22.6191,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "arsitektur": "MobileNetV2",
+                "audio": {
+                    "format": "wav",
+                    "sample_rate": 16000,
+                    "mono": true,
+                    "durasi": "seluruh audio (tanpa dipotong atau di-padding)",
+                    "trim_silence": false
+                },
+                "ekstraksi_fitur": {
+                    "jenis": "Mel-spectrogram (librosa)",
+                    "n_fft": 1024,
+                    "hop_length": 256,
+                    "n_mels": 128,
+                    "power": 2.0,
+                    "window": "hann (default)",
+                    "center": true,
+                    "fmin": 0,
+                    "fmax": 8000,
+                    "power_to_db_ref": "np.max",
+                    "top_db": 80
+                },
+                "normalisasi_spectrogram": "(mel_db - min) / (max - min + 1e-8), rentang 0-1",
+                "konversi_gambar": {
+                    "colormap": "magma (matplotlib), RGB",
+                    "tipe": "uint8 = colormap * 255",
+                    "flip_vertikal": false,
+                    "resize": [
+                        224,
+                        224
+                    ],
+                    "metode_resize": "PIL LANCZOS"
+                },
+                "input_model": {
+                    "shape": [
+                        224,
+                        224,
+                        3
+                    ],
+                    "color_mode": "RGB",
+                    "rentang_piksel": [
+                        0,
+                        255
+                    ],
+                    "normalisasi": "preprocess_input (x/127.5 - 1) sudah ada di dalam model, jangan diulang"
+                },
+                "scaler": null,
+                "class_names": [
+                    "alamanda",
+                    "anggrek",
+                    "dahlia",
+                    "krisan",
+                    "lily",
+                    "matahari",
+                    "mawar",
+                    "melati",
+                    "teratai",
+                    "tulip"
+                ]
+            },
+            "converter_sources": {
+                "convert_audio.py": "# =====================================================\n# 1. IMPORT LIBRARY\n# =====================================================\n\nimport numpy as np\nimport librosa\nimport matplotlib.pyplot as plt\n\nfrom pathlib import Path\nfrom PIL import Image\n\nfrom sklearn.model_selection import train_test_split\n\n# =====================================================\n# 2. KONFIGURASI FOLDER\n# =====================================================\n\n# Lokasi utama project Dataset_Dila\nPROJECT_DIR = Path(__file__).resolve().parent\n\n# Folder dataset audio asli\nBASE_DIR = PROJECT_DIR / \"dataset\"\n\n# Folder hasil konversi\nOUTPUT_DIR = PROJECT_DIR / \"dataset_spectrogram\"\n\n# Konfigurasi audio\nSAMPLE_RATE = 16000\nN_MELS = 128\nN_FFT = 1024\nHOP_LENGTH = 256\n\n# Ukuran gambar\nIMG_SIZE = (224, 224)\n\nnp.random.seed(42)\n\n# =====================================================\n# 3. CEK FOLDER DATASET\n# =====================================================\n\nif not BASE_DIR.exists():\n    raise FileNotFoundError(\n        f\"Folder dataset tidak ditemukan: {BASE_DIR}\"\n    )\n\n# Membaca nama kelas berdasarkan folder\nclass_names = sorted([\n    folder.name\n    for folder in BASE_DIR.iterdir()\n    if folder.is_dir()\n])\n\nprint(\"\\n================================\")\nprint(\"       INFORMASI DATASET\")\nprint(\"================================\")\n\nprint(\"Lokasi project:\", PROJECT_DIR)\nprint(\"Lokasi dataset:\", BASE_DIR)\nprint(\"Jumlah kelas:\", len(class_names))\nprint(\"Nama kelas:\", class_names)\n\nif len(class_names) != 10:\n    raise ValueError(\n        f\"Seharusnya terdapat 10 kelas, ditemukan {len(class_names)}.\"\n    )\n\n# =====================================================\n# 4. MENGUMPULKAN FILE AUDIO\n# =====================================================\n\naudio_paths = []\naudio_labels = []\n\nfor label, class_name in enumerate(class_names):\n\n    class_folder = BASE_DIR / class_name\n\n    # Membaca seluruh file WAV\n    files = [\n        file for file in class_folder.rglob(\"*\")\n        if file.is_file() and file.suffix.lower() == \".wav\"\n    ]\n\n    print(f\"{class_name}: {len(files)} audio\")\n\n    for file_path in files:\n        audio_paths.append(file_path)\n        audio_labels.append(label)\n\naudio_labels = np.array(audio_labels)\n\nprint(\"\\nTotal audio:\", len(audio_paths))\n\nif len(audio_paths) == 0:\n    raise ValueError(\"Tidak ditemukan file audio WAV.\")\n\n# Memastikan setiap kelas memiliki minimal 3 audio\nfor label, class_name in enumerate(class_names):\n\n    total = np.sum(audio_labels == label)\n\n    if total < 3:\n        raise ValueError(\n            f\"Kelas {class_name} hanya memiliki {total} audio.\"\n        )\n\n# =====================================================\n# 5. PEMBAGIAN DATASET\n# =====================================================\n\nprint(\"\\n================================\")\nprint(\"       PEMBAGIAN DATASET\")\nprint(\"================================\")\n\n# Membagi 15% untuk testing\nX_train_val, X_test, y_train_val, y_test = train_test_split(\n    audio_paths,\n    audio_labels,\n    test_size=0.15,\n    random_state=42,\n    stratify=audio_labels\n)\n\n# Membagi sisa data menjadi training dan validation\n# Hasil akhir sekitar 70% : 15% : 15%\n\nX_train, X_val, y_train, y_val = train_test_split(\n    X_train_val,\n    y_train_val,\n    test_size=0.176470588,\n    random_state=42,\n    stratify=y_train_val\n)\n\nprint(\"Total data      :\", len(audio_paths))\nprint(\"Training        :\", len(X_train))\nprint(\"Validation      :\", len(X_val))\nprint(\"Testing         :\", len(X_test))\n\n# =====================================================\n# 6. FUNGSI KONVERSI MEL-SPECTROGRAM\n# =====================================================\n\ndef audio_to_spectrogram(file_path):\n\n    # Membaca audio WAV\n    audio, sr = librosa.load(\n        file_path,\n        sr=SAMPLE_RATE,\n        mono=True\n    )\n\n    if len(audio) == 0:\n        raise ValueError(\"Audio kosong.\")\n\n    # Mengubah audio menjadi Mel-Spectrogram\n    mel_spec = librosa.feature.melspectrogram(\n        y=audio,\n        sr=sr,\n        n_fft=N_FFT,\n        hop_length=HOP_LENGTH,\n        n_mels=N_MELS,\n        power=2.0\n    )\n\n    # Mengubah nilai menjadi decibel\n    mel_db = librosa.power_to_db(\n        mel_spec,\n        ref=np.max\n    )\n\n    # Normalisasi 0 sampai 1\n    mel_min = mel_db.min()\n    mel_max = mel_db.max()\n\n    mel_norm = (\n        (mel_db - mel_min) /\n        (mel_max - mel_min + 1e-8)\n    )\n\n    # Mengubah spectrogram menjadi gambar RGB\n    colormap = plt.colormaps[\"magma\"]\n\n    image_array = (\n        colormap(mel_norm)[:, :, :3] * 255\n    ).astype(np.uint8)\n\n    image = Image.fromarray(image_array)\n\n    # Resize menjadi 224 x 224\n    image = image.resize(\n        IMG_SIZE,\n        Image.Resampling.LANCZOS\n    )\n\n    return image\n\n# =====================================================\n# 7. FUNGSI MENYIMPAN SPECTROGRAM\n# =====================================================\n\ndef save_spectrogram(paths, labels, subset):\n\n    print(f\"\\n================================\")\n    print(f\" MEMPROSES {subset.upper()}\")\n    print(f\"================================\")\n\n    success = 0\n    failed = 0\n\n    for index, (file_path, label) in enumerate(\n        zip(paths, labels)\n    ):\n\n        class_name = class_names[int(label)]\n\n        # Membuat folder sesuai kelas\n        output_folder = OUTPUT_DIR / subset / class_name\n\n        output_folder.mkdir(\n            parents=True,\n            exist_ok=True\n        )\n\n        # Nama gambar mengikuti nama audio\n        output_path = output_folder / (\n            file_path.stem + \".png\"\n        )\n\n        try:\n\n            image = audio_to_spectrogram(file_path)\n\n            image.save(output_path)\n\n            success += 1\n\n        except Exception as error:\n\n            print(f\"Gagal: {file_path}\")\n            print(\"Penyebab:\", error)\n\n            failed += 1\n\n        if (index + 1) % 10 == 0:\n\n            print(\n                f\"Proses: {index + 1}/{len(paths)}\"\n            )\n\n    print(\"\\nHasil:\", subset)\n    print(\"Berhasil:\", success)\n    print(\"Gagal:\", failed)\n\n# =====================================================\n# 8. KONVERSI DATA TRAINING\n# =====================================================\n\nsave_spectrogram(\n    X_train,\n    y_train,\n    \"train\"\n)\n\n# =====================================================\n# 9. KONVERSI DATA VALIDATION\n# =====================================================\n\nsave_spectrogram(\n    X_val,\n    y_val,\n    \"validation\"\n)\n\n# =====================================================\n# 10. KONVERSI DATA TESTING\n# =====================================================\n\nsave_spectrogram(\n    X_test,\n    y_test,\n    \"test\"\n)\n\n# =====================================================\n# 11. INFORMASI HASIL KONVERSI\n# =====================================================\n\nprint(\"\\n================================\")\nprint(\"       HASIL KONVERSI\")\nprint(\"================================\")\n\nprint(\"Lokasi hasil:\", OUTPUT_DIR)\n\nfor subset in [\"train\", \"validation\", \"test\"]:\n\n    print(f\"\\n{subset.upper()}\")\n\n    for class_name in class_names:\n\n        folder = OUTPUT_DIR / subset / class_name\n\n        total = (\n            len(list(folder.glob(\"*.png\")))\n            if folder.exists()\n            else 0\n        )\n\n        print(f\"{class_name}: {total} gambar\")\n\nprint(\"\\n================================\")\nprint(\"      KONVERSI SELESAI\")\nprint(\"================================\")"
+            }
+        },
+        {
+            "architecture": "mobilenetv2",
+            "architecture_name": "MobileNetV2",
+            "dataset": "cats_dogs",
+            "dataset_name": "Cats and Dogs",
+            "input_type": "image",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "num_classes": 2,
+            "labels": [
+                "cats",
+                "dogs"
+            ],
+            "output_type": "sigmoid",
+            "model_path": "models\\mobilenetv2\\cats_dogs\\model.keras",
+            "model_size_mb": 22.6079,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "arsitektur": "MobileNetV2",
+                "input_model": {
+                    "shape": [
+                        224,
+                        224,
+                        3
+                    ],
+                    "color_mode": "RGB",
+                    "rentang_piksel": [
+                        0,
+                        255
+                    ]
+                },
+                "resize": "bilinear, tanpa menjaga aspect ratio",
+                "normalisasi": "preprocess_input (x/127.5 - 1) sudah ada di dalam model, jangan diulang",
+                "ekstraksi_fitur": "MobileNetV2 pretrained ImageNet, fine-tuning 30 layer terakhir (BatchNorm tetap frozen), GlobalAveragePooling2D",
+                "scaler": null,
+                "output": "1 neuron sigmoid = probabilitas kelas dogs; >= 0.5 dogs, < 0.5 cats",
+                "class_names": [
+                    "cats",
+                    "dogs"
+                ]
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "mobilenetv2",
+            "architecture_name": "MobileNetV2",
+            "dataset": "down_syndrome",
+            "dataset_name": "Down Syndrome",
+            "input_type": "image",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "num_classes": 2,
+            "labels": [
+                "downSyndrome",
+                "healthy"
+            ],
+            "output_type": "sigmoid",
+            "model_path": "models\\mobilenetv2\\down_syndrome\\model.keras",
+            "model_size_mb": 22.6079,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "arsitektur": "MobileNetV2",
+                "input_model": {
+                    "shape": [
+                        224,
+                        224,
+                        3
+                    ],
+                    "color_mode": "RGB",
+                    "rentang_piksel": [
+                        0,
+                        255
+                    ]
+                },
+                "resize": "tf.image.resize bilinear, antialias=False, tanpa menjaga aspect ratio",
+                "normalisasi": "preprocess_input (x/127.5 - 1) sudah ada di dalam model, jangan diulang",
+                "ekstraksi_fitur": "MobileNetV2 pretrained ImageNet, fine-tuning 30 layer terakhir (BatchNorm tetap frozen), GlobalAveragePooling2D",
+                "scaler": null,
+                "output": "1 neuron sigmoid = probabilitas kelas healthy; >= 0.5 healthy, < 0.5 downSyndrome",
+                "class_names": [
+                    "downSyndrome",
+                    "healthy"
+                ]
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "mobilenetv2",
+            "architecture_name": "MobileNetV2",
+            "dataset": "batik",
+            "dataset_name": "Motif Batik",
+            "input_type": "image",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "num_classes": 20,
+            "labels": [
+                "batik-bali",
+                "batik-betawi",
+                "batik-celup",
+                "batik-cendrawasih",
+                "batik-ceplok",
+                "batik-ciamis",
+                "batik-garutan",
+                "batik-gentongan",
+                "batik-kawung",
+                "batik-keraton",
+                "batik-lasem",
+                "batik-megamendung",
+                "batik-parang",
+                "batik-pekalongan",
+                "batik-priangan",
+                "batik-sekar",
+                "batik-sidoluhur",
+                "batik-sidomukti",
+                "batik-sogan",
+                "batik-tambal"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\mobilenetv2\\batik\\model.keras",
+            "model_size_mb": 13.0037,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "arsitektur": "MobileNetV2",
+                "input_model": {
+                    "shape": [
+                        224,
+                        224,
+                        3
+                    ],
+                    "color_mode": "RGB",
+                    "rentang_piksel": [
+                        0,
+                        255
+                    ]
+                },
+                "pembersihan_gambar": "putar sesuai EXIF, konversi RGB, simpan ulang JPEG quality 95",
+                "resize": "tf.image.resize bilinear, antialias=False, tanpa menjaga aspect ratio",
+                "normalisasi": "preprocess_input (x/127.5 - 1) sudah ada di dalam model, jangan diulang",
+                "ekstraksi_fitur": "MobileNetV2 pretrained ImageNet, GlobalAveragePooling2D",
+                "scaler": null,
+                "output": "softmax 20 kelas, urutan sesuai class_names",
+                "class_names": [
+                    "batik-bali",
+                    "batik-betawi",
+                    "batik-celup",
+                    "batik-cendrawasih",
+                    "batik-ceplok",
+                    "batik-ciamis",
+                    "batik-garutan",
+                    "batik-gentongan",
+                    "batik-kawung",
+                    "batik-keraton",
+                    "batik-lasem",
+                    "batik-megamendung",
+                    "batik-parang",
+                    "batik-pekalongan",
+                    "batik-priangan",
+                    "batik-sekar",
+                    "batik-sidoluhur",
+                    "batik-sidomukti",
+                    "batik-sogan",
+                    "batik-tambal"
+                ]
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "vgg16",
+            "architecture_name": "VGG16",
+            "dataset": "flora",
+            "dataset_name": "Flora Vokal",
+            "input_type": "audio",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "num_classes": 10,
+            "labels": [
+                "alamanda",
+                "anggrek",
+                "dahlia",
+                "krisan",
+                "lily",
+                "matahari",
+                "mawar",
+                "melati",
+                "teratai",
+                "tulip"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\vgg16\\flora\\model.h5",
+            "model_size_mb": 110.994,
+            "scaler_path": null,
+            "runtime": "vgg_service",
+            "preprocessing": {
+                "input_size": [
+                    224,
+                    224,
+                    3
+                ],
+                "normalization": "rescale 1./255",
+                "feature_extraction": "VGG16 pretrained ImageNet (include_top=False), fine-tune layer prefix block5, GlobalAveragePooling2D -> Dense(128, relu) -> Dropout(0.5) -> Dense(num_classes, softmax)",
+                "augmentation_during_training": {
+                    "status": "inactive/nonaktif",
+                    "parameters": {
+                        "geometric_augmentation": "disabled; train_dila.py passes augmentation=False"
+                    }
+                },
+                "audio_to_image": {
+                    "sr": 22050,
+                    "mono": true,
+                    "n_mels": 128,
+                    "mel_scale": "Mel-Spectrogram",
+                    "power_to_db": {
+                        "ref": "np.max"
+                    },
+                    "figsize": [
+                        5,
+                        3
+                    ],
+                    "dpi": 100,
+                    "format": "PNG",
+                    "colormap": "magma",
+                    "origin": "lower",
+                    "axis": "off",
+                    "subplots_adjust": {
+                        "left": 0,
+                        "right": 1,
+                        "bottom": 0,
+                        "top": 1
+                    },
+                    "savefig": {
+                        "bbox_inches": "tight",
+                        "pad_inches": 0
+                    }
+                },
+                "framework": {
+                    "tensorflow": "2.15.0",
+                    "numpy": "1.24.3",
+                    "librosa": "required",
+                    "soundfile": "required"
+                }
+            },
+            "converter_sources": {
+                "convert_audio_dila.py": "import argparse\nfrom pathlib import Path\n\nimport librosa\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n\nAUDIO_EXTENSIONS = {\".mp3\", \".wav\"}\n\n\ndef convert_audio_dataset(source_folder, destination_folder):\n    source = Path(source_folder)\n    destination = Path(destination_folder)\n    if not source.is_dir():\n        raise FileNotFoundError(f\"Folder asal tidak ditemukan: {source}\")\n    if destination.exists():\n        raise FileExistsError(f\"Folder tujuan sudah ada: {destination}\")\n\n    class_dirs = sorted(path for path in source.iterdir() if path.is_dir())\n    if not class_dirs:\n        raise ValueError(f\"Tidak ada subfolder kelas di {source}\")\n\n    converted = 0\n    for class_dir in class_dirs:\n        audio_files = sorted(\n            path for path in class_dir.iterdir()\n            if path.is_file() and path.suffix.lower() in AUDIO_EXTENSIONS\n        )\n        if not audio_files:\n            raise ValueError(f\"Tidak ada file audio yang didukung di {class_dir}\")\n\n        output_dir = destination / class_dir.name\n        output_dir.mkdir(parents=True, exist_ok=True)\n        for audio_path in audio_files:\n            signal, sample_rate = librosa.load(audio_path, sr=22050, mono=True)\n            mel = librosa.feature.melspectrogram(\n                y=signal, sr=sample_rate, n_mels=128\n            )\n            mel_db = librosa.power_to_db(mel, ref=np.max)\n\n            figure, axis = plt.subplots(figsize=(5, 3))\n            axis.imshow(mel_db, aspect=\"auto\", origin=\"lower\", cmap=\"magma\")\n            axis.axis(\"off\")\n            figure.subplots_adjust(left=0, right=1, bottom=0, top=1)\n            output_path = output_dir / f\"{audio_path.stem}.png\"\n            figure.savefig(\n                output_path, bbox_inches=\"tight\", pad_inches=0, dpi=100\n            )\n            plt.close(figure)\n            converted += 1\n\n    print(f\"Konversi selesai: {converted} PNG disimpan di {destination}\")\n\n\ndef main():\n    parser = argparse.ArgumentParser(\n        description=\"Ubah audio Dila menjadi gambar Mel-Spectrogram.\"\n    )\n    parser.add_argument(\n        \"folder_asal\",\n        nargs=\"?\",\n        default=\"dataset_teman/dataset_dila\",\n    )\n    parser.add_argument(\n        \"folder_tujuan\",\n        nargs=\"?\",\n        default=\"dataset_teman/dataset_dila_spectrogram\",\n    )\n    args = parser.parse_args()\n    convert_audio_dataset(args.folder_asal, args.folder_tujuan)\n\n\nif __name__ == \"__main__\":\n    main()\n"
+            }
+        },
+        {
+            "architecture": "vgg16",
+            "architecture_name": "VGG16",
+            "dataset": "cats_dogs",
+            "dataset_name": "Cats and Dogs",
+            "input_type": "image",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "num_classes": 2,
+            "labels": [
+                "cats",
+                "dogs"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\vgg16\\cats_dogs\\model.h5",
+            "model_size_mb": 110.9797,
+            "scaler_path": null,
+            "runtime": "vgg_service",
+            "preprocessing": {
+                "input_size": [
+                    224,
+                    224,
+                    3
+                ],
+                "normalization": "rescale 1./255",
+                "feature_extraction": "VGG16 pretrained ImageNet (include_top=False), fine-tune layer prefix block5, GlobalAveragePooling2D -> Dense(128, relu) -> Dropout(0.5) -> Dense(num_classes, softmax)",
+                "augmentation_during_training": {
+                    "status": "active",
+                    "parameters": {
+                        "rotation_range": 15,
+                        "width_shift_range": 0.1,
+                        "height_shift_range": 0.1,
+                        "zoom_range": 0.1,
+                        "horizontal_flip": true
+                    }
+                },
+                "framework": {
+                    "tensorflow": "2.15.0",
+                    "numpy": "1.24.3"
+                }
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "vgg16",
+            "architecture_name": "VGG16",
+            "dataset": "down_syndrome",
+            "dataset_name": "Down Syndrome",
+            "input_type": "image",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "num_classes": 2,
+            "labels": [
+                "downSyndrome",
+                "healthy"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\vgg16\\down_syndrome\\model.h5",
+            "model_size_mb": 110.9797,
+            "scaler_path": null,
+            "runtime": "vgg_service",
+            "preprocessing": {
+                "input_size": [
+                    224,
+                    224,
+                    3
+                ],
+                "normalization": "rescale 1./255",
+                "feature_extraction": "VGG16 pretrained ImageNet (include_top=False), fine-tune layer prefix block5, GlobalAveragePooling2D -> Dense(128, relu) -> Dropout(0.5) -> Dense(num_classes, softmax)",
+                "augmentation_during_training": {
+                    "status": "active",
+                    "parameters": {
+                        "rotation_range": 15,
+                        "width_shift_range": 0.1,
+                        "height_shift_range": 0.1,
+                        "zoom_range": 0.1,
+                        "horizontal_flip": true
+                    }
+                },
+                "framework": {
+                    "tensorflow": "2.15.0",
+                    "numpy": "1.24.3"
+                }
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "vgg16",
+            "architecture_name": "VGG16",
+            "dataset": "batik",
+            "dataset_name": "Motif Batik",
+            "input_type": "image",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "num_classes": 20,
+            "labels": [
+                "batik-bali",
+                "batik-betawi",
+                "batik-celup",
+                "batik-cendrawasih",
+                "batik-ceplok",
+                "batik-ciamis",
+                "batik-garutan",
+                "batik-gentongan",
+                "batik-kawung",
+                "batik-keraton",
+                "batik-lasem",
+                "batik-megamendung",
+                "batik-parang",
+                "batik-pekalongan",
+                "batik-priangan",
+                "batik-sekar",
+                "batik-sidoluhur",
+                "batik-sidomukti",
+                "batik-sogan",
+                "batik-tambal"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\vgg16\\batik\\model.h5",
+            "model_size_mb": 111.0086,
+            "scaler_path": null,
+            "runtime": "vgg_service",
+            "preprocessing": {
+                "input_size": [
+                    224,
+                    224,
+                    3
+                ],
+                "normalization": "rescale 1./255",
+                "feature_extraction": "VGG16 pretrained ImageNet (include_top=False), fine-tune layer prefix block5, GlobalAveragePooling2D -> Dense(128, relu) -> Dropout(0.5) -> Dense(num_classes, softmax)",
+                "augmentation_during_training": {
+                    "status": "active",
+                    "parameters": {
+                        "rotation_range": 15,
+                        "width_shift_range": 0.1,
+                        "height_shift_range": 0.1,
+                        "zoom_range": 0.1,
+                        "horizontal_flip": true
+                    }
+                },
+                "framework": {
+                    "tensorflow": "2.15.0",
+                    "numpy": "1.24.3"
+                }
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "cnn",
+            "architecture_name": "CNN",
+            "dataset": "flora",
+            "dataset_name": "Flora Vokal",
+            "input_type": "audio",
+            "input_shape": [
+                160,
+                160,
+                3
+            ],
+            "num_classes": 10,
+            "labels": [
+                "alamanda",
+                "anggrek",
+                "dahlia",
+                "krisan",
+                "lily",
+                "matahari",
+                "mawar",
+                "melati",
+                "teratai",
+                "tulip"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\cnn\\flora\\model.keras",
+            "model_size_mb": 1.3285,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "dataset": "Flower Audio Spectrogram",
+                "architecture": "CNN",
+                "input_size": [
+                    160,
+                    160
+                ],
+                "color_mode": "RGB",
+                "normalization": "Rescaling 1/255",
+                "augmentation": [
+                    "RandomFlip",
+                    "RandomRotation",
+                    "RandomZoom"
+                ],
+                "feature_extraction": "Log Spectrogram",
+                "scaler": null,
+                "audio_representation": "Log Spectrogram"
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "cnn",
+            "architecture_name": "CNN",
+            "dataset": "cats_dogs",
+            "dataset_name": "Cats and Dogs",
+            "input_type": "image",
+            "input_shape": [
+                160,
+                160,
+                3
+            ],
+            "num_classes": 2,
+            "labels": [
+                "cats",
+                "dogs"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\cnn\\cats_dogs\\model.keras",
+            "model_size_mb": 1.3167,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "dataset": "Cats and Dogs",
+                "architecture": "CNN",
+                "input_size": [
+                    160,
+                    160
+                ],
+                "color_mode": "RGB",
+                "normalization": "Rescaling 1/255",
+                "augmentation": [
+                    "RandomFlip",
+                    "RandomRotation",
+                    "RandomZoom"
+                ],
+                "feature_extraction": "Raw image pixels",
+                "scaler": null
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "cnn",
+            "architecture_name": "CNN",
+            "dataset": "down_syndrome",
+            "dataset_name": "Down Syndrome",
+            "input_type": "image",
+            "input_shape": [
+                160,
+                160,
+                3
+            ],
+            "num_classes": 2,
+            "labels": [
+                "downSyndrome",
+                "healthy"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\cnn\\down_syndrome\\model.keras",
+            "model_size_mb": 1.3167,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "dataset": "Down Syndrome Face Images",
+                "architecture": "CNN",
+                "input_size": [
+                    160,
+                    160
+                ],
+                "color_mode": "RGB",
+                "normalization": "Rescaling 1/255",
+                "augmentation": [
+                    "RandomFlip",
+                    "RandomRotation",
+                    "RandomZoom"
+                ],
+                "feature_extraction": "Raw image pixels",
+                "scaler": null
+            },
+            "converter_sources": {}
+        },
+        {
+            "architecture": "cnn",
+            "architecture_name": "CNN",
+            "dataset": "batik",
+            "dataset_name": "Motif Batik",
+            "input_type": "image",
+            "input_shape": [
+                160,
+                160,
+                3
+            ],
+            "num_classes": 20,
+            "labels": [
+                "batik-bali",
+                "batik-betawi",
+                "batik-celup",
+                "batik-cendrawasih",
+                "batik-ceplok",
+                "batik-ciamis",
+                "batik-garutan",
+                "batik-gentongan",
+                "batik-kawung",
+                "batik-keraton",
+                "batik-lasem",
+                "batik-megamendung",
+                "batik-parang",
+                "batik-pekalongan",
+                "batik-priangan",
+                "batik-sekar",
+                "batik-sidoluhur",
+                "batik-sidomukti",
+                "batik-sogan",
+                "batik-tambal"
+            ],
+            "output_type": "softmax",
+            "model_path": "models\\cnn\\batik\\model.keras",
+            "model_size_mb": 1.3433,
+            "scaler_path": null,
+            "runtime": "tensorflow",
+            "preprocessing": {
+                "dataset": "Indonesian Batik Motifs",
+                "architecture": "CNN",
+                "input_size": [
+                    160,
+                    160
+                ],
+                "color_mode": "RGB",
+                "normalization": "Rescaling 1/255",
+                "augmentation": [
+                    "RandomFlip",
+                    "RandomRotation",
+                    "RandomZoom"
+                ],
+                "feature_extraction": "Raw image pixels",
+                "scaler": null
+            },
+            "converter_sources": {}
+        }
+    ],
+    "errors": []
+}

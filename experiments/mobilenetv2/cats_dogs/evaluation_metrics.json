@@ -1,0 +1,8 @@
+{
+    "test_loss": 0.11023017764091492,
+    "test_accuracy": 0.95652174949646,
+    "precision_macro": 0.96,
+    "recall_macro": 0.9565217391304348,
+    "f1_macro": 0.956439393939394,
+    "jumlah_data_test": 138
+}

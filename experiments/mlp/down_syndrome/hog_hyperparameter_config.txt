@@ -1,0 +1,28 @@
+Jumlah eksperimen tambahan HOG: 11
+
+
+                experiment hidden_layers activation optimizer  learning_rate  \
+0      hog_activation_tanh      (64, 32)       tanh      adam         0.0010   
+1   hog_activation_sigmoid      (64, 32)    sigmoid      adam         0.0010   
+2        hog_optimizer_sgd      (64, 32)       relu       sgd         0.0010   
+3    hog_optimizer_rmsprop      (64, 32)       relu   rmsprop         0.0010   
+4         hog_hidden_32_16      (32, 16)       relu      adam         0.0010   
+5        hog_hidden_128_64     (128, 64)       relu      adam         0.0010   
+6            hog_lr_0_0003      (64, 32)       relu      adam         0.0003   
+7             hog_lr_0_003      (64, 32)       relu      adam         0.0030   
+8    hog_l2_regularization      (64, 32)       relu      adam         0.0010   
+9          hog_dropout_0_2      (64, 32)       relu      adam         0.0010   
+10         hog_dropout_0_5      (64, 32)       relu      adam         0.0010   
+
+    batch_size  dropout_rate  l2_strength  
+0           32           0.0       0.0000  
+1           32           0.0       0.0000  
+2           32           0.0       0.0000  
+3           32           0.0       0.0000  
+4           32           0.0       0.0000  
+5           32           0.0       0.0000  
+6           32           0.0       0.0000  
+7           32           0.0       0.0000  
+8           32           0.0       0.0001  
+9           32           0.2       0.0000  
+10          32           0.5       0.0000  

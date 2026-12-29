@@ -1,0 +1,24 @@
+=== FINAL TEST RESULTS ===
+Accuracy  : 0.7940
+Precision : 0.7993
+Recall    : 0.7938
+F1-score  : 0.7930
+Test loss : 0.443212
+
+Correct predictions  : 239
+Incorrect predictions: 62
+
+
+         dataset architecture feature_extraction image_size  input_dim  \
+0  Down Syndrome          MLP                HOG      64x64       1764   
+
+  hidden_layers activation optimizer  learning_rate  dropout  ...  accuracy  \
+0         64-32       relu      adam         0.0003      0.0  ...   0.79402   
+
+   precision_macro  recall_macro  f1_macro  test_loss  parameters  \
+0         0.799348      0.793797  0.793012   0.443212      115106   
+
+   training_time  preprocessing_time  inference_time  average_inference_time  
+0       12.19843            6.299983        0.019235                0.000064  
+
+[1 rows x 24 columns]

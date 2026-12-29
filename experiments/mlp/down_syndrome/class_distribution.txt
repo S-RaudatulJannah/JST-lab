@@ -1,0 +1,4 @@
+              total_images  percentage
+label                                 
+downSyndrome          1000        50.0
+healthy               1000        50.0

@@ -1,0 +1,17 @@
+architecture,dataset,status,input_shape,output_shape,parameters,model_size_mb,verification_time,error
+mlp,flora,PASS,"(None, 3666)","(None, 10)",237098,0.9261,0.508,
+mlp,cats_dogs,PASS,"(None, 1764)","(None, 2)",115106,1.3461,0.184,
+mlp,down_syndrome,PASS,"(None, 1764)","(None, 2)",115106,1.342,0.158,
+mlp,batik,PASS,"(None, 54)","(None, 20)",6260,0.1004,0.136,
+mobilenetv2,flora,PASS,"(None, 224, 224, 3)","(None, 10)",2423242,22.6191,8.474,
+mobilenetv2,cats_dogs,PASS,"(None, 224, 224, 3)","(None, 1)",2422081,22.6079,8.637,
+mobilenetv2,down_syndrome,PASS,"(None, 224, 224, 3)","(None, 1)",2422081,22.6079,8.12,
+mobilenetv2,batik,PASS,"(None, 224, 224, 3)","(None, 20)",2591060,13.0037,8.145,
+vgg16,flora,FAIL,,,,,0.266,"Layer ""dense"" expects 1 input(s), but it received 2 input tensors. Inputs received: [<KerasTensor shape=(None, 7, 7, 512), dtype=float32, sparse=False, ragged=False, name=keras_tensor_19>, <KerasTensor shape=(None, 7, 7, 512), dtype=float32, sparse=False, ragged=False, name=keras_tensor_20>]"
+vgg16,cats_dogs,FAIL,,,,,0.334,"Layer ""dense"" expects 1 input(s), but it received 2 input tensors. Inputs received: [<KerasTensor shape=(None, 7, 7, 512), dtype=float32, sparse=False, ragged=False, name=keras_tensor_19>, <KerasTensor shape=(None, 7, 7, 512), dtype=float32, sparse=False, ragged=False, name=keras_tensor_20>]"
+vgg16,down_syndrome,FAIL,,,,,0.314,"Layer ""dense"" expects 1 input(s), but it received 2 input tensors. Inputs received: [<KerasTensor shape=(None, 7, 7, 512), dtype=float32, sparse=False, ragged=False, name=keras_tensor_19>, <KerasTensor shape=(None, 7, 7, 512), dtype=float32, sparse=False, ragged=False, name=keras_tensor_20>]"
+vgg16,batik,FAIL,,,,,0.306,"Layer ""dense"" expects 1 input(s), but it received 2 input tensors. Inputs received: [<KerasTensor shape=(None, 7, 7, 512), dtype=float32, sparse=False, ragged=False, name=keras_tensor_19>, <KerasTensor shape=(None, 7, 7, 512), dtype=float32, sparse=False, ragged=False, name=keras_tensor_20>]"
+cnn,flora,PASS,"(None, 160, 160, 3)","(None, 10)",111050,1.3285,5.405,
+cnn,cats_dogs,PASS,"(None, 160, 160, 3)","(None, 2)",110018,1.3167,5.376,
+cnn,down_syndrome,PASS,"(None, 160, 160, 3)","(None, 2)",110018,1.3167,5.592,
+cnn,batik,PASS,"(None, 160, 160, 3)","(None, 20)",112340,1.3433,5.592,

@@ -1,0 +1,23 @@
+index,precision,recall,f1-score,support
+batik-bali,0.05102,0.833333,0.096154,6.0
+batik-betawi,0.0,0.0,0.0,6.0
+batik-celup,0.0,0.0,0.0,7.0
+batik-cendrawasih,0.0,0.0,0.0,7.0
+batik-ceplok,0.0,0.0,0.0,6.0
+batik-ciamis,0.0,0.0,0.0,5.0
+batik-garutan,0.0,0.0,0.0,7.0
+batik-gentongan,0.333333,0.125,0.181818,8.0
+batik-kawung,0.0,0.0,0.0,5.0
+batik-keraton,0.0,0.0,0.0,6.0
+batik-lasem,0.0,0.0,0.0,8.0
+batik-megamendung,0.0,0.0,0.0,7.0
+batik-parang,0.0,0.0,0.0,5.0
+batik-pekalongan,0.0,0.0,0.0,7.0
+batik-priangan,0.0,0.0,0.0,6.0
+batik-sekar,0.0,0.0,0.0,6.0
+batik-sidoluhur,0.0,0.0,0.0,7.0
+batik-sidomukti,0.0,0.0,0.0,8.0
+batik-sogan,0.222222,0.571429,0.32,7.0
+batik-tambal,0.0,0.0,0.0,6.0
+macro avg,0.030329,0.076488,0.029899,130.0
+weighted avg,0.034833,0.076923,0.032857,130.0

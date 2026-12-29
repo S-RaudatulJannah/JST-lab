@@ -1,0 +1,76 @@
+[1/5] hog_baseline | Accuracy: 0.1692 | F1: 0.1538 | Classes: 20/20 | Time: 7.63 s
+[2/5] lbp_baseline | Accuracy: 0.2231 | F1: 0.2020 | Classes: 20/20 | Time: 5.50 s
+[3/5] color_hist_baseline | Accuracy: 0.1462 | F1: 0.1161 | Classes: 20/20 | Time: 4.11 s
+[4/5] lbp_color_baseline | Accuracy: 0.1538 | F1: 0.1286 | Classes: 18/20 | Time: 3.45 s
+[5/5] hog_lbp_color_baseline | Accuracy: 0.1538 | F1: 0.1422 | Classes: 19/20 | Time: 5.54 s
+
+Total experiment time: 31.54 seconds
+
+=== FEATURE EXPERIMENT COMPARISON ===
+
+
+                experiment       feature_type  input_dim  train_accuracy  \
+0             lbp_baseline                LBP         54        0.350051   
+1             hog_baseline                HOG       1764        0.455927   
+2   hog_lbp_color_baseline  HOG + LBP + Color       1866        0.487842   
+3       lbp_color_baseline        LBP + Color        102        0.309017   
+4      color_hist_baseline    Color Histogram         48        0.308004   
+5       activation_sigmoid        RGB Flatten       3072        0.213779   
+6                lr_0_0003        RGB Flatten       3072        0.147416   
+7        optimizer_rmsprop        RGB Flatten       3072        0.151469   
+8                 batch_64        RGB Flatten       3072        0.142857   
+9        l2_regularization        RGB Flatten       3072        0.127660   
+10           optimizer_sgd        RGB Flatten       3072        0.182371   
+11           hidden_128_64        RGB Flatten       3072        0.139311   
+12         activation_tanh        RGB Flatten       3072        0.136272   
+13            hidden_32_16        RGB Flatten       3072        0.127153   
+14                lr_0_003        RGB Flatten       3072        0.122087   
+15  resolution_64_baseline        RGB Flatten      12288        0.089666   
+16                Baseline        RGB Flatten       3072        0.087133   
+17             dropout_0_5        RGB Flatten       3072        0.056231   
+18             dropout_0_2        RGB Flatten       3072        0.056231   
+19   resolution_64_sigmoid        RGB Flatten      12288        0.056231   
+
+    val_accuracy  val_macro_f1    val_ce  predicted_classes  parameters  \
+0       0.223077      0.202000  2.806102                 20        6260   
+1       0.169231      0.153809  2.885090                 20      115700   
+2       0.153846      0.142197  2.878433                 19      122228   
+3       0.153846      0.128563  2.857603                 18        9332   
+4       0.146154      0.116142  2.917447                 20        5876   
+5       0.123077      0.098038  2.892839                 14      199412   
+6       0.115385      0.089482  2.942784                 14      199412   
+7       0.123077      0.082315  2.901288                 14      199412   
+8       0.107692      0.070190  2.947541                 12      199412   
+9       0.107692      0.068636  2.982315                  9      199412   
+10      0.107692      0.068456  2.938347                 13      199412   
+11      0.092308      0.058966  2.929146                  9      402900   
+12      0.107692      0.056222  2.940007                  9      199412   
+13      0.100000      0.051511  2.921484                  9       99204   
+14      0.107692      0.043906  2.874218                  8      199412   
+15      0.084615      0.040093  2.971819                  7      789236   
+16      0.076923      0.029899  2.945222                  7      199412   
+17      0.053846      0.005109  2.995234                  1      199412   
+18      0.053846      0.005109  2.995446                  1      199412   
+19      0.053846      0.005109  2.997004                  1      789236   
+
+    training_time  
+0        5.503852  
+1        7.628292  
+2        5.535884  
+3        3.449449  
+4        4.111847  
+5       12.058066  
+6        7.135056  
+7        6.252753  
+8        5.290111  
+9        8.374152  
+10      28.006466  
+11       8.522516  
+12       9.886392  
+13       8.693227  
+14       7.197470  
+15      11.055419  
+16      10.323473  
+17       8.222122  
+18       6.354420  
+19      11.161193  

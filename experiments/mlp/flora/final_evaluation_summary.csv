@@ -1,0 +1,2 @@
+index,dataset,architecture,hidden_layers,activation,optimizer,dropout,augmentation,training_samples,validation_samples,testing_samples,accuracy,precision_macro,recall_macro,f1_macro,test_loss,parameters,training_time,inference_time,preprocessing_time
+0,Flora-Vokal,MLP,64-32,ReLU,Adam,0.2,True,834,30,30,0.9,0.926667,0.9,0.901667,0.339141,237098,7.886631,0.010856,0.635833

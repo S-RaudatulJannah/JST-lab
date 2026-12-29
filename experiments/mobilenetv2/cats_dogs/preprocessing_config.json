@@ -1,0 +1,24 @@
+{
+    "arsitektur": "MobileNetV2",
+    "input_model": {
+        "shape": [
+            224,
+            224,
+            3
+        ],
+        "color_mode": "RGB",
+        "rentang_piksel": [
+            0,
+            255
+        ]
+    },
+    "resize": "bilinear, tanpa menjaga aspect ratio",
+    "normalisasi": "preprocess_input (x/127.5 - 1) sudah ada di dalam model, jangan diulang",
+    "ekstraksi_fitur": "MobileNetV2 pretrained ImageNet, fine-tuning 30 layer terakhir (BatchNorm tetap frozen), GlobalAveragePooling2D",
+    "scaler": null,
+    "output": "1 neuron sigmoid = probabilitas kelas dogs; >= 0.5 dogs, < 0.5 cats",
+    "class_names": [
+        "cats",
+        "dogs"
+    ]
+}

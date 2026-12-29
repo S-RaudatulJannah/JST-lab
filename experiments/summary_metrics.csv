@@ -1,0 +1,17 @@
+architecture,dataset,accuracy,precision_macro,recall_macro,f1_macro,test_samples,test_loss,metric_precision
+mlp,flora,0.9,0.926667,0.9,0.901667,30,0.339141,6 desimal dari tabel notebook
+mlp,cats_dogs,0.594203,0.602843,0.594203,0.585497,138,0.679377,6 desimal dari tabel notebook
+mlp,down_syndrome,0.79402,0.799348,0.793797,0.793012,301,0.443212,6 desimal dari tabel notebook
+mlp,batik,0.1955,0.1727,0.197,0.176,133,2.6552,4 desimal dari output notebook
+mobilenetv2,flora,0.9,0.925,0.9,0.8971428571428571,30,0.4440143406391144,Presisi JSON asli
+mobilenetv2,cats_dogs,0.95652174949646,0.96,0.9565217391304348,0.956439393939394,138,0.11023017764091492,Presisi JSON asli
+mobilenetv2,down_syndrome,0.87,0.8737,0.87,0.8697,300,0.3308,Macro metrics: 4 desimal dari classification report
+mobilenetv2,batik,0.29729729890823364,0.34388601594483953,0.3008928571428572,0.29738608613608614,148,2.450336217880249,Presisi JSON asli
+vgg16,flora,0.875,0.91,0.88,0.88,40,0.3824,Macro metrics: 2 desimal dari laporan asli
+vgg16,cats_dogs,0.8116,0.81,0.81,0.81,138,0.3854,Macro metrics: 2 desimal dari laporan asli
+vgg16,down_syndrome,0.8975,0.9,0.9,0.9,400,0.2708,Macro metrics: 2 desimal dari laporan asli
+vgg16,batik,0.2629,0.3,0.27,0.27,194,2.4836,Macro metrics: 2 desimal dari laporan asli
+cnn,flora,0.10000000149011612,0.01,0.1,0.02,30,2.298887014389038,Macro metrics: 2 desimal dari classification report
+cnn,cats_dogs,0.5652173757553101,0.57,0.57,0.56,138,0.697367787361145,Macro metrics: 2 desimal dari classification report
+cnn,down_syndrome,0.6933333277702332,0.69,0.69,0.69,300,0.5864114165306091,Macro metrics: 2 desimal dari classification report
+cnn,batik,0.12162162363529205,0.07,0.12,0.09,148,2.951275587081909,Macro metrics: 2 desimal dari classification report
